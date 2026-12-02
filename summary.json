@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02T13:03:23+00:00",
- "updated_berlin": "02.12.2026, 14:03 Uhr",
+ "updated_utc": "2026-12-02T13:25:06+00:00",
+ "updated_berlin": "02.12.2026, 14:25 Uhr",
  "play_money": true,
  "hauptportfolio": null,
  "hauptportfolio_archive": {
@@ -160,17 +160,17 @@
   {
    "name": "riskparity",
    "label": "Risiko-Parit\u00e4t (ohne Filter) (neu)",
-   "value": 989.760174619375,
-   "total": -0.010239825380624956,
-   "week": 0.00979439442533403,
-   "day": -0.0010702496300794007,
+   "value": 989.6640451773599,
+   "total": -0.010335954822640159,
+   "week": 0.009696319180264368,
+   "day": -0.0011672696577363917,
    "fees": 3.0629080279260297,
    "trades": 4,
    "dd": -0.04735771681383405,
    "npos": 4,
    "selected": false,
    "worst_day": -0.014064378104962638,
-   "vol_d": 0.006016869379433816,
+   "vol_d": 0.00601719709515991,
    "ndays": 46
   },
   {
@@ -206,22 +206,6 @@
    "ndays": 46
   },
   {
-   "name": "edgegate",
-   "label": "Mindest-Vorteil 3x Kosten (tsmom) (Tom-Idee)",
-   "value": 964.8650260512161,
-   "total": -0.035134973948783954,
-   "week": -7.642408243691001e-06,
-   "day": -0.0024001308835441826,
-   "fees": 0.8242862677347678,
-   "trades": 7,
-   "dd": -0.053891638087581684,
-   "npos": 1,
-   "selected": false,
-   "worst_day": -0.014584295255352986,
-   "vol_d": 0.004887013857821977,
-   "ndays": 46
-  },
-  {
    "name": "guard",
    "label": "Schutzregeln 2-Signal + 5 %-Risiko (donchian) (Tom-Idee)",
    "value": 964.553593027552,
@@ -251,6 +235,22 @@
    "selected": false,
    "worst_day": -0.029156675246393315,
    "vol_d": 0.008365016589916417,
+   "ndays": 46
+  },
+  {
+   "name": "edgegate",
+   "label": "Mindest-Vorteil 3x Kosten (tsmom) (Tom-Idee)",
+   "value": 964.3046981207083,
+   "total": -0.03569530187929171,
+   "week": -0.0005883699018561783,
+   "day": -0.0029794689827026266,
+   "fees": 0.8242862677347678,
+   "trades": 7,
+   "dd": -0.053891638087581684,
+   "npos": 1,
+   "selected": false,
+   "worst_day": -0.014584295255352986,
+   "vol_d": 0.004892107603226306,
    "ndays": 46
   },
   {
@@ -352,87 +352,87 @@
   {
    "name": "bench_btc",
    "label": "Buy & Hold BTC (Vergleich)",
-   "value": 761.1004730309019,
-   "total": -0.2388995269690981,
-   "week": 0.011377589543472899,
-   "day": -0.009946225413026921,
+   "value": 759.5787700281992,
+   "total": -0.24042122997180082,
+   "week": 0.009355496049370027,
+   "day": -0.011925685228137306,
    "fees": 0.999000999000999,
    "trades": 1,
    "dd": -0.3266397989468729,
    "npos": 1,
    "selected": false,
    "worst_day": -0.05977094056996335,
-   "vol_d": 0.02135695756232228,
+   "vol_d": 0.02136780920390062,
    "ndays": 46
   }
  ],
  "total_fees": 83.04376739180319,
  "total_trades": 176,
  "last_cycles": {
-  "crypto": "2026-12-02T13:00:00",
-  "stocks": "2026-12-02T12:53:43",
+  "crypto": "2026-12-02T13:15:00",
+  "stocks": "2026-12-02T13:05:01",
   "all": null
  },
  "memecoins_trending": [
   {
    "symbol": "SI",
    "name": "Super Inu",
-   "change_24h": null,
+   "change_24h": 16642.17417,
    "risk": "SEHR HOCH"
   },
   {
    "symbol": "RITUAL",
    "name": "Ritual",
-   "change_24h": 916.2328,
+   "change_24h": 926.72188,
    "risk": "HOCH"
   },
   {
    "symbol": "MEME",
    "name": "Memecoin",
-   "change_24h": 162.80015,
+   "change_24h": 166.14592,
    "risk": "SEHR HOCH"
   },
   {
    "symbol": "HYPE",
    "name": "Hyperliquid",
-   "change_24h": -4.54639,
+   "change_24h": -4.4289,
    "risk": "keine Warnzeichen"
   },
   {
    "symbol": "MON",
    "name": "Monad",
-   "change_24h": -1.14847,
+   "change_24h": -4.87809,
    "risk": "keine Warnzeichen"
   },
   {
    "symbol": "EVAA",
    "name": "EVAA Protocol",
-   "change_24h": 27.37959,
+   "change_24h": 25.99914,
    "risk": "SEHR HOCH"
   },
   {
    "symbol": "PENGU",
    "name": "Pudgy Penguins",
-   "change_24h": -0.80841,
+   "change_24h": -0.86012,
    "risk": "keine Warnzeichen"
   },
   {
    "symbol": "BLESS",
    "name": "Bless",
-   "change_24h": 3.21311,
+   "change_24h": -0.74428,
    "risk": "HOCH"
-  },
-  {
-   "symbol": "ZEC",
-   "name": "Zcash",
-   "change_24h": -5.11632,
-   "risk": "keine Warnzeichen"
   },
   {
    "symbol": "BTC",
    "name": "Bitcoin",
-   "change_24h": -1.54439,
+   "change_24h": -1.55116,
    "risk": "keine Warnzeichen"
+  },
+  {
+   "symbol": "XTEN",
+   "name": "Extended",
+   "change_24h": -14.90608,
+   "risk": "HOCH"
   }
  ],
  "selected_strategies": [
@@ -456,7 +456,7 @@
    {
     "id": "L051",
     "family": "satrend",
-    "ret": 0.001195539541004655,
+    "ret": 0.0012740212520329806,
     "trades": 6
    }
   ],
@@ -504,11 +504,11 @@
    }
   },
   "tracked_wallets": 3,
-  "last_discovery": "2026-12-02T00:16:58",
+  "last_discovery": "2026-12-02T13:19:19",
   "desk": {
    "kills": {
     "holder_min": 16,
-    "holder_zahl_fehlt": 2112,
+    "holder_zahl_fehlt": 2208,
     "insider_cluster_gross": 624,
     "schaetzung_top10_risiko": 1996,
     "schaetzung_insider_risiko": 3727,
@@ -517,8 +517,8 @@
     "dev_anteil": 144
    },
    "penalties": {
-    "liquiditaet_duenn": 1485,
-    "volumen_unter_marktwert": 524,
+    "liquiditaet_duenn": 1501,
+    "volumen_unter_marktwert": 540,
     "insider_cluster_mittel": 128,
     "graph_insider_mittel": 174,
     "pump_1h_moderat": 153,
@@ -531,9 +531,9 @@
    "flex": {
     "plausibel": 16
    },
-   "pnl_usd": -2284.5741221356807,
-   "open_positions": 5,
-   "trades": 292,
+   "pnl_usd": -2283.8611303373004,
+   "open_positions": 4,
+   "trades": 294,
    "books": [
     {
      "name": "Hauptbuch",
@@ -555,7 +555,7 @@
     },
     {
      "name": "stop35",
-     "pnl_usd": -285.2500181557991,
+     "pnl_usd": -285.12691317518625,
      "open": 1,
      "trades": 49
     },
@@ -567,21 +567,27 @@
     },
     {
      "name": "leiter50",
-     "pnl_usd": -129.34055962779803,
+     "pnl_usd": -103.80989657569944,
      "open": 2,
-     "trades": 38
+     "trades": 39
     },
     {
      "name": "leiter40_schnell",
-     "pnl_usd": -232.98611644780522,
+     "pnl_usd": -235.20551569051668,
      "open": 1,
      "trades": 46
     },
     {
      "name": "schnellstop",
-     "pnl_usd": -307.64667576152215,
-     "open": 1,
-     "trades": 35
+     "pnl_usd": -330.3680527531419,
+     "open": 0,
+     "trades": 36
+    },
+    {
+     "name": "winner_focus",
+     "pnl_usd": 0.0,
+     "open": 0,
+     "trades": 0
     }
    ]
   }
@@ -675,9 +681,9 @@
   "alerts_total": 84
  },
  "kol_lab": {
-  "observed_swaps": 41561,
-  "median_lag_min": 765.3,
-  "median_premium": -0.6531062676131862,
+  "observed_swaps": 41610,
+  "median_lag_min": 766.7,
+  "median_premium": -0.6530958078246945,
   "books": {
    "kol_fast": {
     "value": 730.5220198095095,
@@ -699,7 +705,7 @@
    },
    {
     "name": "Cupsey",
-    "coverage": 0.8791
+    "coverage": 0.8668
    },
    {
     "name": "dv",
@@ -751,7 +757,7 @@
    },
    {
     "name": "washy idiot dumbass",
-    "coverage": 0.9722
+    "coverage": 0.9665
    },
    {
     "name": "letterbomb",
@@ -767,7 +773,7 @@
    "high": 270,
    "normal": 248,
    "copy": 270,
-   "polled_last": 15,
+   "polled_last": 13,
    "copy_only_high": true
   }
  },
@@ -784,22 +790,22 @@
   "open": 0,
   "qualified_wallets": 0,
   "observed_wallets": 2,
-  "last_cycle": "2026-12-02T13:03:15.658608",
+  "last_cycle": "2026-12-02T13:25:07.152249",
   "transport": {
    "connected": true,
    "queue_size": 0,
    "rpc": {
-    "requests": 520,
+    "requests": 588,
     "last_method": "getSignaturesForAddress",
     "last_status": 200,
-    "request_errors": 106,
+    "request_errors": 107,
     "last_error": "HTTPSConnectionPool(host='api.mainnet-beta.solana.com', port=443): Read timed out. (read timeout=5)",
-    "rate_limited": 18
+    "rate_limited": 24
    },
    "subscriptions": 4,
-   "connected_at": "2026-12-02T12:54:03.149277",
-   "last_error": "sent 1011 (internal error) keepalive ping timeout; no close frame received",
-   "reconnects": 20,
+   "connected_at": "2026-12-02T13:13:08.353466",
+   "last_error": "no close frame received or sent",
+   "reconnects": 21,
    "notifications": 10,
    "last_notification": "2026-12-02T05:28:14.713656",
    "transaction_requests": 10,
@@ -1058,10 +1064,10 @@
    "costs_eur": 196.2
   },
   "desk": {
-   "pnl_usd": -2284.5741221356807,
-   "trades": 292,
-   "open_positions": 5,
-   "pnl_usd_24h": 2046.7162786126764
+   "pnl_usd": -2283.8611303373004,
+   "trades": 294,
+   "open_positions": 4,
+   "pnl_usd_24h": 956.0771157163623
   },
   "strategies_in_plus": [
    {
@@ -1077,7 +1083,7 @@
     "id": "L051",
     "family": "satrend",
     "symbol": null,
-    "ret": 0.001195539541004655,
+    "ret": 0.0012740212520329806,
     "decide_in": 21,
     "status": "l\u00e4uft (Langsam-Pfad) \u2013 Entscheidung in 326 Tagen",
     "promoted": false
