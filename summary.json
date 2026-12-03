@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03T05:19:43+00:00",
- "updated_berlin": "03.12.2026, 06:19 Uhr",
+ "updated_utc": "2026-12-03T05:50:25+00:00",
+ "updated_berlin": "03.12.2026, 06:50 Uhr",
  "play_money": true,
  "hauptportfolio": null,
  "hauptportfolio_archive": {
@@ -160,17 +160,17 @@
   {
    "name": "riskparity",
    "label": "Risiko-Parit\u00e4t (ohne Filter) (neu)",
-   "value": 990.0890394971595,
-   "total": -0.00991096050284046,
-   "week": 0.010129916017964202,
-   "day": -0.0021173975897561537,
+   "value": 988.7666812001125,
+   "total": -0.011233318799887426,
+   "week": 0.008780791219834994,
+   "day": -0.0034501649330308526,
    "fees": 3.0831566342770644,
    "trades": 5,
    "dd": -0.04735771681383405,
    "npos": 4,
    "selected": false,
    "worst_day": -0.014064378104962638,
-   "vol_d": 0.005960998610221218,
+   "vol_d": 0.005973515459148664,
    "ndays": 47
   },
   {
@@ -240,17 +240,17 @@
   {
    "name": "edgegate",
    "label": "Mindest-Vorteil 3x Kosten (tsmom) (Tom-Idee)",
-   "value": 959.0236425997637,
-   "total": -0.04097635740023631,
-   "week": -0.006061690022676869,
-   "day": -0.005573377439822447,
+   "value": 954.9120035178024,
+   "total": -0.045087996482197634,
+   "week": -0.010323019377689313,
+   "day": -0.009836800346036956,
    "fees": 0.8242862677347678,
    "trades": 7,
-   "dd": -0.05817071792239348,
+   "dd": -0.0622086011154559,
    "npos": 1,
    "selected": false,
    "worst_day": -0.014584295255352986,
-   "vol_d": 0.0048883892711224855,
+   "vol_d": 0.005015620765098372,
    "ndays": 47
   },
   {
@@ -352,24 +352,24 @@
   {
    "name": "bench_btc",
    "label": "Buy & Hold BTC (Vergleich)",
-   "value": 743.734506380951,
-   "total": -0.25626549361904905,
-   "week": -0.0116989294088502,
-   "day": -0.015999283459299907,
+   "value": 729.0620850700641,
+   "total": -0.2709379149299359,
+   "week": -0.03119616876685083,
+   "day": -0.03541168527665561,
    "fees": 0.999000999000999,
    "trades": 1,
    "dd": -0.3266397989468729,
    "npos": 1,
    "selected": false,
    "worst_day": -0.05977094056996335,
-   "vol_d": 0.021229784302143687,
+   "vol_d": 0.02161370356721319,
    "ndays": 47
   }
  ],
  "total_fees": 83.06401599815422,
  "total_trades": 177,
  "last_cycles": {
-  "crypto": "2026-12-03T05:19:10",
+  "crypto": "2026-12-03T05:49:40",
   "stocks": "2026-12-02T23:54:41",
   "all": null
  },
@@ -377,61 +377,61 @@
   {
    "symbol": "RITUAL",
    "name": "Ritual",
-   "change_24h": 201.4391,
+   "change_24h": 186.95972,
    "risk": "HOCH"
   },
   {
    "symbol": "APE",
    "name": "ApeCoin",
-   "change_24h": -21.02077,
+   "change_24h": -22.40062,
    "risk": "SEHR HOCH"
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "change_24h": -3.92832,
+   "risk": "keine Warnzeichen"
   },
   {
    "symbol": "EVAA",
    "name": "EVAA Protocol",
-   "change_24h": -17.57637,
-   "risk": "SEHR HOCH"
+   "change_24h": -8.9075,
+   "risk": "HOCH"
   },
   {
    "symbol": "MEME",
    "name": "Memecoin",
-   "change_24h": 88.44289,
+   "change_24h": 90.38216,
    "risk": "SEHR HOCH"
   },
   {
    "symbol": "RIVER",
    "name": "River",
-   "change_24h": 58.45228,
+   "change_24h": 54.27479,
    "risk": "SEHR HOCH"
   },
   {
-   "symbol": "PENGU",
-   "name": "Pudgy Penguins",
-   "change_24h": -0.9806,
+   "symbol": "LIT",
+   "name": "Lighter",
+   "change_24h": -8.02767,
    "risk": "keine Warnzeichen"
-  },
-  {
-   "symbol": "FIGHT",
-   "name": "FIGHT",
-   "change_24h": -13.03958,
-   "risk": "SEHR HOCH"
   },
   {
    "symbol": "HYPE",
    "name": "Hyperliquid",
-   "change_24h": -6.1182,
+   "change_24h": -7.34406,
    "risk": "keine Warnzeichen"
   },
   {
    "symbol": "ZEC",
    "name": "Zcash",
-   "change_24h": -5.25286,
+   "change_24h": -6.1629,
    "risk": "keine Warnzeichen"
   },
   {
-   "symbol": "MON",
-   "name": "Monad",
-   "change_24h": 3.48282,
+   "symbol": "SOL",
+   "name": "Solana",
+   "change_24h": -5.11758,
    "risk": "keine Warnzeichen"
   }
  ],
@@ -531,9 +531,9 @@
    "flex": {
     "plausibel": 33
    },
-   "pnl_usd": -2382.5813164519286,
-   "open_positions": 3,
-   "trades": 315,
+   "pnl_usd": -2386.917704191381,
+   "open_positions": 2,
+   "trades": 316,
    "books": [
     {
      "name": "Hauptbuch",
@@ -555,7 +555,7 @@
     },
     {
      "name": "stop35",
-     "pnl_usd": -324.87681827646156,
+     "pnl_usd": -310.0909133952657,
      "open": 2,
      "trades": 50
     },
@@ -567,9 +567,9 @@
     },
     {
      "name": "leiter50",
-     "pnl_usd": -120.41549278644607,
-     "open": 1,
-     "trades": 42
+     "pnl_usd": -139.5377854070939,
+     "open": 0,
+     "trades": 43
     },
     {
      "name": "leiter40_schnell",
@@ -725,14 +725,14 @@
  },
  "watcher": {
   "line": "\u2139\ufe0f W\u00e4chter (24 h: 3 Info): \ud83d\udcf0 Cointelegraph: Why Coinbase took its stablecoin rewards case to the Fed [fed]",
-  "last_run": "2026-12-03T04:24:06+00:00",
+  "last_run": "2026-12-03T05:19:46+00:00",
   "active": [],
   "alerts_total": 85
  },
  "kol_lab": {
-  "observed_swaps": 41941,
-  "median_lag_min": 772.8,
-  "median_premium": -0.6541961533129625,
+  "observed_swaps": 41950,
+  "median_lag_min": 773.1,
+  "median_premium": -0.6542073058927412,
   "books": {
    "kol_fast": {
     "value": 730.5220198095095,
@@ -750,11 +750,11 @@
   "wallets": [
    {
     "name": "Orangie",
-    "coverage": 0.9818
+    "coverage": 0.9904
    },
    {
     "name": "Cupsey",
-    "coverage": 0.5479
+    "coverage": 0.5465
    },
    {
     "name": "dv",
@@ -822,7 +822,7 @@
    "high": 270,
    "normal": 248,
    "copy": 270,
-   "polled_last": 10,
+   "polled_last": 8,
    "copy_only_high": true
   }
  },
@@ -839,22 +839,22 @@
   "open": 0,
   "qualified_wallets": 0,
   "observed_wallets": 2,
-  "last_cycle": "2026-12-03T05:19:37.597636",
+  "last_cycle": "2026-12-03T05:50:20.971965",
   "transport": {
    "connected": false,
    "queue_size": 0,
    "rpc": {
-    "requests": 221,
+    "requests": 261,
     "last_method": "getSignaturesForAddress",
     "last_status": 200,
     "rate_limited": 7,
-    "request_errors": 19,
-    "last_error": "413 Client Error: Request Entity Too Large for url: https://api.mainnet-beta.solana.com/"
+    "request_errors": 20,
+    "last_error": "HTTPSConnectionPool(host='api.mainnet-beta.solana.com', port=443): Read timed out. (read timeout=5)"
    },
    "subscriptions": 4,
-   "connected_at": "2026-12-03T04:23:38.277443",
+   "connected_at": "2026-12-03T05:20:30.264148",
    "last_error": "sent 1011 (internal error) keepalive ping timeout; no close frame received",
-   "reconnects": 10,
+   "reconnects": 11,
    "notifications": 4,
    "last_notification": "2026-12-03T02:31:26.763183",
    "transaction_requests": 4,
@@ -1102,7 +1102,7 @@
  "bot_running": true,
  "health": {
   "level": "HINWEIS",
-  "time": "2026-12-02T23:54:39+00:00"
+  "time": "2026-12-03T05:49:32+00:00"
  },
  "path_to_real_money": {
   "title": "Weg zu echtem Geld",
@@ -1113,10 +1113,10 @@
    "costs_eur": 196.2
   },
   "desk": {
-   "pnl_usd": -2382.5813164519286,
-   "trades": 315,
-   "open_positions": 3,
-   "pnl_usd_24h": 568.8444805565856
+   "pnl_usd": -2386.917704191381,
+   "trades": 316,
+   "open_positions": 2,
+   "pnl_usd_24h": 22.806179405365867
   },
   "strategies_in_plus": [
    {
@@ -1153,72 +1153,72 @@
   }
  },
  "sniper": {
-  "updated_berlin": "03.12.2026, 06:19",
+  "updated_berlin": "03.12.2026, 06:49",
   "counts": {
    "gruen": 0,
-   "gelb": 4,
-   "rot": 2
+   "gelb": 7,
+   "rot": 3
   },
   "candidates": [
    {
     "symbol": "S-CLAUDIA",
     "verdict": "gelb",
-    "score": 60.81,
+    "score": 57.77,
     "why": "Sicherheits-Check bestanden, aber: fast nur K\u00e4ufe in 1 h (Pump-Jagd, hat bisher meist verloren).",
-    "liq": 98116.61,
-    "h1_pct": 20.21,
+    "liq": 99464.05,
+    "h1_pct": 15.82,
     "top10_pct": 21.73886473197444,
     "url": "https://dexscreener.com/solana/dta2du78o4giffvdbnbavcqcbto9a5roawiy5d8usduo"
    },
    {
     "symbol": "MARS",
     "verdict": "gelb",
-    "score": 51.49,
-    "why": "Sicherheits-Check bestanden, aber: Kurs in der letzten Stunde nicht im Plus; Score nur 51 (unter 55).",
-    "liq": 64133.34,
-    "h1_pct": -27.14,
+    "score": 52.34,
+    "why": "Sicherheits-Check bestanden, aber: Kurs in der letzten Stunde nicht im Plus; fast nur K\u00e4ufe in 1 h (Pump-Jagd, hat bisher meist verloren); Score nur 52 (unter 55).",
+    "liq": 59276.39,
+    "h1_pct": -14.61,
     "top10_pct": 17.450323539193864,
     "url": "https://dexscreener.com/solana/43gs1zqjafqyhnjcunkwrkxenadgqyapm1acvtkbrc5r"
    },
    {
-    "symbol": "Chadmas",
-    "verdict": "gelb",
-    "score": 50.44,
-    "why": "Sicherheits-Check bestanden, aber: Liquidit\u00e4t unter 40.000 $; Score nur 50 (unter 55).",
-    "liq": 35173.49,
-    "h1_pct": 3.65,
-    "top10_pct": 19.965322721938,
-    "url": "https://dexscreener.com/solana/4xhlmdwlpbwpjrhrcxz2xhjgzwmtftqnzqnlpkyvrahx"
-   },
-   {
     "symbol": "FI",
     "verdict": "gelb",
-    "score": 47.26,
-    "why": "Sicherheits-Check bestanden, aber: Kurs in der letzten Stunde nicht im Plus; Score nur 47 (unter 55).",
-    "liq": 94279.25,
-    "h1_pct": -21.61,
+    "score": 51.17,
+    "why": "Sicherheits-Check bestanden, aber: Kurs in der letzten Stunde nicht im Plus; fast nur K\u00e4ufe in 1 h (Pump-Jagd, hat bisher meist verloren); Score nur 51 (unter 55).",
+    "liq": 90350.49,
+    "h1_pct": -17.5,
     "top10_pct": 12.370319026257327,
     "url": "https://dexscreener.com/solana/t8mb3thrla6trrvfv1fkpbvks2pyiuhkvcjy3y7gxsz"
    },
    {
-    "symbol": "PQC",
-    "verdict": "rot",
-    "score": 61.23,
-    "why": "Nicht kaufen: Kurs in 1 h \u00fcber +200 % (Pump).",
-    "liq": 51255.4,
-    "h1_pct": 213.0,
-    "top10_pct": 20.277389959600807,
-    "url": "https://dexscreener.com/solana/ryqsntfkjneowjjvybbbzpw79nzcizgpb98byehhpem"
+    "symbol": "Chadmas",
+    "verdict": "gelb",
+    "score": 50.6,
+    "why": "Sicherheits-Check bestanden, aber: Liquidit\u00e4t unter 40.000 $; Score nur 51 (unter 55).",
+    "liq": 34409.34,
+    "h1_pct": 4.11,
+    "top10_pct": 19.965322721938,
+    "url": "https://dexscreener.com/solana/4xhlmdwlpbwpjrhrcxz2xhjgzwmtftqnzqnlpkyvrahx"
    },
    {
-    "symbol": "Jellykit",
-    "verdict": "rot",
-    "score": 46.07,
-    "why": "Nicht kaufen: Liquidit\u00e4t nicht zu 100 % gesperrt oder verbrannt; gro\u00dfes Insider-Netzwerk.",
-    "liq": 57552.7,
-    "h1_pct": -25.93,
-    "top10_pct": 12.313386604877742,
-    "url": "https://dexscreener.com/solana/ugjxymsrlayrfmk2pkm4x9q2ocfmyt3ckaqdvtcjwbu"
+    "symbol": "WEIRDCORE",
+    "verdict": "gelb",
+    "score": 50.05,
+    "why": "Sicherheits-Check bestanden, aber: Kurs in der letzten Stunde nicht im Plus; Top-10-Holder \u00fcber 25 % oder unbekannt; Liquidit\u00e4t unter 40.000 $.",
+    "liq": 32795.87,
+    "h1_pct": -27.61,
+    "top10_pct": 26.498264195844897,
+    "url": "https://dexscreener.com/solana/8emchvsn2vfdemupvavvreyddkpkr5qnxdibpzginnkz"
+   },
+   {
+    "symbol": "BLACKOUT",
+    "verdict": "gelb",
+    "score": 47.7,
+    "why": "Sicherheits-Check bestanden, aber: Liquidit\u00e4t unter 40.000 $; Score nur 48 (unter 55).",
+    "liq": 37842.47,
+    "h1_pct": 3.63,
+    "top10_pct": 11.137887418086681,
+    "url": "https://dexscreener.com/solana/34joatqzbmya5vn4jacuxgvl26gjmcn2uodnsxzdz3vf"
    }
   ],
   "telegram": "aktiv",
