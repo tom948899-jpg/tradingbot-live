@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03T18:39:20+00:00",
- "updated_berlin": "03.12.2026, 19:39 Uhr",
+ "updated_utc": "2026-12-03T18:43:50+00:00",
+ "updated_berlin": "03.12.2026, 19:43 Uhr",
  "play_money": true,
  "hauptportfolio": null,
  "hauptportfolio_archive": {
@@ -796,16 +796,16 @@
   "open": 0,
   "qualified_wallets": 0,
   "observed_wallets": 2,
-  "last_cycle": "2026-12-03T18:39:13.606854",
+  "last_cycle": "2026-12-03T18:43:43.011447",
   "transport": {
    "connected": true,
    "queue_size": 0,
    "rpc": {
-    "requests": 1159,
-    "last_method": "getTransaction",
+    "requests": 1173,
+    "last_method": "getSignaturesForAddress",
     "last_status": 200,
     "rate_limited": 64,
-    "request_errors": 30,
+    "request_errors": 32,
     "last_error": "HTTPSConnectionPool(host='api.mainnet-beta.solana.com', port=443): Read timed out. (read timeout=5)"
    },
    "subscriptions": 4,
@@ -1361,7 +1361,7 @@
    {
     "name": "dip_buy",
     "label": "Dip",
-    "pnl_usd": -66.37,
+    "pnl_usd": -63.3,
     "realized_usd": -53.41,
     "today_usd": -53.41,
     "today_trades": 4,
@@ -1621,7 +1621,7 @@
    "last": null
   },
   "x_feed": {
-   "age_min": 11,
+   "age_min": 16,
    "stale": false
   },
   "x_skill": {
@@ -1654,7 +1654,7 @@
   "rules": "locker",
   "pulse": {
    "alive_s": 8,
-   "scan_age_s": 8,
+   "scan_age_s": 278,
    "last_scan_berlin": "03.12.2026, 19:39",
    "scans_ok": 3,
    "scans_failed": 0,
