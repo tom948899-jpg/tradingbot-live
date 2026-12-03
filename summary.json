@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03T18:30:35+00:00",
- "updated_berlin": "03.12.2026, 19:30 Uhr",
+ "updated_utc": "2026-12-03T18:39:20+00:00",
+ "updated_berlin": "03.12.2026, 19:39 Uhr",
  "play_money": true,
  "hauptportfolio": null,
  "hauptportfolio_archive": {
@@ -681,10 +681,10 @@
   "substituted": {}
  },
  "watcher": {
-  "line": "\u2139\ufe0f W\u00e4chter (24 h: 1 Info): \ud83d\udcf0 Cointelegraph: Why Coinbase took its stablecoin rewards case to the Fed [fed]",
-  "last_run": "2026-12-03T16:48:30+00:00",
+  "line": "\u2139\ufe0f W\u00e4chter (24 h: 2 Info): \ud83d\udcf0 Cointelegraph: Trump Media reveals Bitcoin loan terms as sell-off pressures collateral [sell-off]",
+  "last_run": "2026-12-03T18:35:21+00:00",
   "active": [],
-  "alerts_total": 85
+  "alerts_total": 86
  },
  "kol_lab": {
   "observed_swaps": 44183,
@@ -796,31 +796,31 @@
   "open": 0,
   "qualified_wallets": 0,
   "observed_wallets": 2,
-  "last_cycle": "2026-12-03T18:30:34.017905",
+  "last_cycle": "2026-12-03T18:39:13.606854",
   "transport": {
    "connected": true,
    "queue_size": 0,
    "rpc": {
-    "requests": 1126,
-    "last_method": "getSignaturesForAddress",
+    "requests": 1159,
+    "last_method": "getTransaction",
     "last_status": 200,
     "rate_limited": 64,
-    "request_errors": 25,
-    "last_error": "413 Client Error: Request Entity Too Large for url: https://api.mainnet-beta.solana.com/"
+    "request_errors": 30,
+    "last_error": "HTTPSConnectionPool(host='api.mainnet-beta.solana.com', port=443): Read timed out. (read timeout=5)"
    },
    "subscriptions": 4,
-   "connected_at": "2026-12-03T18:15:55.816530",
-   "last_error": "server rejected WebSocket connection: HTTP 429",
-   "reconnects": 40,
-   "notifications": 23,
-   "last_notification": "2026-12-03T18:01:47.583288",
-   "transaction_requests": 23,
-   "signed_swaps": 14,
+   "connected_at": "2026-12-03T18:36:19.770724",
+   "last_error": "no close frame received or sent",
+   "reconnects": 41,
+   "notifications": 29,
+   "last_notification": "2026-12-03T18:38:34.188070",
+   "transaction_requests": 29,
+   "signed_swaps": 19,
    "transaction_unavailable": 5
   },
   "skipped": {
    "stale_signal": 10,
-   "unqualified_wallet": 67
+   "unqualified_wallet": 68
   },
   "latency_s": {
    "n": 0,
@@ -1076,6 +1076,20 @@
    "open_positions": 0,
    "pnl_usd_24h": -111.61297345443135
   },
+  "session": {
+   "date": "2026-12-03",
+   "start": 1796281880.1113563,
+   "start_equity": 2205.1,
+   "origin": "trade",
+   "pnl": 109.9,
+   "balance": 109.9,
+   "pct": 4.98,
+   "mult": 1.05
+  },
+  "sniper_24h": {
+   "pnl_usd": 109.90387096640808,
+   "sells": 8
+  },
   "strategies_in_plus": [
    {
     "id": "L176",
@@ -1113,24 +1127,24 @@
   "pass_check": {
    "earliest": "15./16.12.2026",
    "light": "red",
-   "reason": "Noch rot, weil der Memecoin-Desk seit Start noch im Minus liegt und \u00fcber L176 erst in 42 Tagen entschieden wird."
+   "reason": "Noch rot, weil \u00fcber L176 erst in 42 Tagen entschieden wird."
   }
  },
  "sniper": {
-  "updated_berlin": "03.12.2026, 19:28",
+  "updated_berlin": "03.12.2026, 19:38",
   "counts": {
    "gruen": 1,
    "gelb": 1,
-   "rot": 7
+   "rot": 8
   },
   "candidates": [
    {
     "symbol": "2027",
     "verdict": "gruen",
-    "score": 54.09,
-    "why": "Alle Sicherheits-Checks bestanden, Kurs 1 h +2 %, Top-10 27 %, Liquidit\u00e4t 29k $, Score 54. Trotzdem Memecoin: hohes Risiko.",
-    "liq": 29454.75,
-    "h1_pct": 2.31,
+    "score": 53.58,
+    "why": "Alle Sicherheits-Checks bestanden, Kurs 1 h +3 %, Top-10 27 %, Liquidit\u00e4t 30k $, Score 54. Trotzdem Memecoin: hohes Risiko.",
+    "liq": 30182.11,
+    "h1_pct": 2.64,
     "top10_pct": 26.592306077626795,
     "url": "https://dexscreener.com/solana/8qdwtmejzd89tch51apoqz4mthkwbxkvnbsne9d1yx7e",
     "smart_n": 0,
@@ -1146,15 +1160,17 @@
     "x_velocity": "flat",
     "dead": [],
     "verdict_no_dead": "gruen",
-    "strat": []
+    "strat": [
+     "dip_buy"
+    ]
    },
    {
     "symbol": "FUNNY",
     "verdict": "gelb",
-    "score": 42.22,
+    "score": 41.6,
     "why": "Sicherheits-Check bestanden, aber: Top-10-Holder \u00fcber 30 %; Score nur 42 (unter 50).",
-    "liq": 39449.93,
-    "h1_pct": 1.29,
+    "liq": 39146.03,
+    "h1_pct": 0.3,
     "top10_pct": 32.51691780287663,
     "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
     "smart_n": 0,
@@ -1175,17 +1191,17 @@
    {
     "symbol": "GROKAMI",
     "verdict": "rot",
-    "score": 71.07,
+    "score": 68.99,
     "why": "Nicht kaufen: Kurs in 1 h \u00fcber +200 % (Pump).",
-    "liq": 26783.07,
-    "h1_pct": 243.0,
+    "liq": 26926.28,
+    "h1_pct": 250.0,
     "top10_pct": 14.761037773898032,
     "url": "https://dexscreener.com/solana/fwp2nqcjvwca86mxxzwtccan2g3rgw25sqcgf7wedjri",
     "smart_n": 0,
     "smart_bonus": 0,
     "smart_wallets": [],
     "x_accounts": 3,
-    "x_bonus": 2.0,
+    "x_bonus": 0,
     "x_posts": 3,
     "x_users": [
      "DegenFlow_",
@@ -1194,21 +1210,21 @@
     ],
     "x_early": 0,
     "x_early_rate": null,
-    "x_late": 0,
+    "x_late": 3,
     "x_velocity": "flat",
     "dead": [],
     "verdict_no_dead": "rot",
     "strat": []
    },
    {
-    "symbol": "KAZUNON",
+    "symbol": "q/acc",
     "verdict": "rot",
-    "score": 60.24,
-    "why": "Nicht kaufen: schon verloren, Sperre bis 10:20 Uhr (04.12.).",
-    "liq": 34368.24,
-    "h1_pct": 14.92,
-    "top10_pct": 4.828389731549653,
-    "url": "https://dexscreener.com/solana/fuuhnnsdjkbwptpqla7masfiqd9sczxpug9umzqxcoqa",
+    "score": 58.88,
+    "why": "Nicht kaufen: schon verloren, Sperre bis 10:45 Uhr (04.12.); tot/abw\u00e4rts: Kurs 52 % unter dem beobachteten Hoch.",
+    "liq": 31780.04,
+    "h1_pct": 99.8,
+    "top10_pct": 23.133982363081742,
+    "url": "https://dexscreener.com/solana/2emkvythzy1ixk3a2wfqzpqqjpvz9cv8ewbpixoyadiw",
     "smart_n": 0,
     "smart_bonus": 0,
     "smart_wallets": [],
@@ -1220,18 +1236,20 @@
     "x_early_rate": null,
     "x_late": 0,
     "x_velocity": "flat",
-    "dead": [],
+    "dead": [
+     "tot/abw\u00e4rts: Kurs 52 % unter dem beobachteten Hoch"
+    ],
     "verdict_no_dead": "gruen",
     "strat": []
    },
    {
     "symbol": "Warren",
     "verdict": "rot",
-    "score": 59.17,
-    "why": "Nicht kaufen: tot/abw\u00e4rts: Kurs 86 % unter dem beobachteten Hoch; tot/abw\u00e4rts: in 24 h schon -64 %; Liquidit\u00e4t nicht zu 100 % gesperrt oder verbrannt.",
-    "liq": 81981.27,
-    "h1_pct": 15.27,
-    "top10_pct": 14.604597095182285,
+    "score": 57.74,
+    "why": "Nicht kaufen: tot/abw\u00e4rts: Kurs 87 % unter dem beobachteten Hoch; tot/abw\u00e4rts: in 24 h schon -60 %; Liquidit\u00e4t nicht zu 100 % gesperrt oder verbrannt.",
+    "liq": 81408.1,
+    "h1_pct": 12.81,
+    "top10_pct": 14.474394405145759,
     "url": "https://dexscreener.com/solana/3xwcgdwimy9xybiwbbjwfhssmsvbvdgmfeapbbbve391",
     "smart_n": 0,
     "smart_bonus": 0,
@@ -1245,37 +1263,38 @@
     "x_late": 0,
     "x_velocity": "flat",
     "dead": [
-     "tot/abw\u00e4rts: Kurs 86 % unter dem beobachteten Hoch",
-     "tot/abw\u00e4rts: in 24 h schon -64 %"
+     "tot/abw\u00e4rts: Kurs 87 % unter dem beobachteten Hoch",
+     "tot/abw\u00e4rts: in 24 h schon -60 %"
     ],
     "verdict_no_dead": "rot",
     "strat": []
    },
    {
-    "symbol": "Jellykit",
+    "symbol": "MARS",
     "verdict": "rot",
-    "score": 56.46,
-    "why": "Nicht kaufen: tot/abw\u00e4rts: Kurs 88 % unter dem beobachteten Hoch; tot/abw\u00e4rts: in 24 h schon -73 %; Liquidit\u00e4t nicht zu 100 % gesperrt oder verbrannt.",
-    "liq": 38704.64,
-    "h1_pct": 7.39,
-    "top10_pct": 12.849074821298917,
-    "url": "https://dexscreener.com/solana/ugjxymsrlayrfmk2pkm4x9q2ocfmyt3ckaqdvtcjwbu",
+    "score": 53.1,
+    "why": "Nicht kaufen: tot/abw\u00e4rts: Kurs 63 % unter dem beobachteten Hoch; tot/abw\u00e4rts: in 1 h schon -27 %.",
+    "liq": 52327.38,
+    "h1_pct": -26.74,
+    "top10_pct": 16.883838784697932,
+    "url": "https://dexscreener.com/solana/43gs1zqjafqyhnjcunkwrkxenadgqyapm1acvtkbrc5r",
     "smart_n": 0,
     "smart_bonus": 0,
     "smart_wallets": [],
-    "x_accounts": 0,
+    "x_accounts": 1,
     "x_bonus": 0,
-    "x_posts": 0,
+    "x_posts": 1,
     "x_users": [],
     "x_early": 0,
     "x_early_rate": null,
     "x_late": 0,
     "x_velocity": "flat",
     "dead": [
-     "tot/abw\u00e4rts: Kurs 88 % unter dem beobachteten Hoch",
-     "tot/abw\u00e4rts: in 24 h schon -73 %"
+     "tot/abw\u00e4rts: Kurs 63 % unter dem beobachteten Hoch",
+     "tot/abw\u00e4rts: in 1 h schon -27 %",
+     "tot/abw\u00e4rts: in 6 h schon -44 %"
     ],
-    "verdict_no_dead": "rot",
+    "verdict_no_dead": "gelb",
     "strat": []
    }
   ],
@@ -1342,7 +1361,7 @@
    {
     "name": "dip_buy",
     "label": "Dip",
-    "pnl_usd": -53.83,
+    "pnl_usd": -66.37,
     "realized_usd": -53.41,
     "today_usd": -53.41,
     "today_trades": 4,
@@ -1499,7 +1518,7 @@
   },
   "rejects": {
    "fresh_launch": [
-    519,
+    538,
     5,
     [
      [
@@ -1517,7 +1536,7 @@
     ]
    ],
    "steady_buyers": [
-    519,
+    538,
     17,
     [
      [
@@ -1535,8 +1554,8 @@
     ]
    ],
    "dip_buy": [
-    519,
-    13,
+    538,
+    15,
     [
      [
       "hartes Rot oder tot/Sperre",
@@ -1553,7 +1572,7 @@
     ]
    ],
    "x_early": [
-    519,
+    538,
     9,
     [
      [
@@ -1572,11 +1591,16 @@
    ]
   },
   "rejects_since": 1796300791.5895565,
-  "rejects_scans": 46,
-  "strat_hits": [],
+  "rejects_scans": 48,
+  "strat_hits": [
+   [
+    "dip_buy",
+    "2027"
+   ]
+  ],
   "dead": {
-   "killed": 5,
-   "flipped": 3
+   "killed": 6,
+   "flipped": 4
   },
   "smart": {
    "coins_with_buys": 0,
@@ -1587,7 +1611,7 @@
    "coins": 55,
    "investigated_hits": 3,
    "flipped": 1,
-   "feed_age_min": 0
+   "feed_age_min": 11
   },
   "gmgn": {
    "on": false,
@@ -1597,7 +1621,7 @@
    "last": null
   },
   "x_feed": {
-   "age_min": 3,
+   "age_min": 11,
    "stale": false
   },
   "x_skill": {
@@ -1624,15 +1648,15 @@
   },
   "counts_strict": {
    "gruen": 0,
-   "gelb": 1,
+   "gelb": 2,
    "rot": 8
   },
   "rules": "locker",
   "pulse": {
-   "alive_s": 13,
-   "scan_age_s": 123,
-   "last_scan_berlin": "03.12.2026, 19:28",
-   "scans_ok": 1,
+   "alive_s": 8,
+   "scan_age_s": 8,
+   "last_scan_berlin": "03.12.2026, 19:39",
+   "scans_ok": 3,
    "scans_failed": 0,
    "pauses_24h": 22,
    "paused_min_24h": 176,
