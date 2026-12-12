@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-10T05:45:38+00:00",
- "updated_berlin": "10.12.2026, 06:45 Uhr",
+ "updated_utc": "2026-12-12T05:45:16+00:00",
+ "updated_berlin": "12.12.2026, 06:45 Uhr",
  "play_money": true,
  "hauptportfolio": null,
  "hauptportfolio_archive": {
@@ -13,16 +13,16 @@
   "reason": "ETF-Kernportfolio passt nicht zum Ziel Krypto-Strategien auf Papier zu erforschen. Keine Liquidation, kein Reset."
  },
  "papier_200": {
-  "value": 200.7414706561716,
-  "return_total": 0.003707353280858028,
-  "return_today": -0.0002725616512084805,
+  "value": 197.99535469584853,
+  "return_total": -0.010023226520757378,
+  "return_today": -0.0007895224981628868,
   "fees": 1.0,
   "start": 200.0,
   "positions": {
    "EUNL.DE": {
     "qty": 1.5647476900902624,
     "entry": 127.17705305480956,
-    "price": 128.2899932861328,
+    "price": 126.53500366210938,
     "stop": null,
     "target": null
    }
@@ -42,24 +42,8 @@
    "npos": 0,
    "selected": false,
    "worst_day": -0.009086890173044537,
-   "vol_d": 0.0038844485137774125,
-   "ndays": 54
-  },
-  {
-   "name": "klein",
-   "label": "Papier 200 \u20ac (MSCI World \u2013 Aktiv-Topf passt bei diesem Kapital nicht, ETF-Scheiben unter 20 \u20ac)",
-   "value": 200.7414706561716,
-   "total": 0.003707353280858028,
-   "week": -0.010718839245839606,
-   "day": -0.0002725616512084805,
-   "fees": 1.0,
-   "trades": 1,
-   "dd": -0.07221702407751518,
-   "npos": 1,
-   "selected": false,
-   "worst_day": -0.03214002008121197,
-   "vol_d": 0.012420558049585018,
-   "ndays": 35
+   "vol_d": 0.003814591190116921,
+   "ndays": 56
   },
   {
    "name": "meme",
@@ -75,23 +59,7 @@
    "selected": false,
    "worst_day": 0.0,
    "vol_d": 0.0,
-   "ndays": 54
-  },
-  {
-   "name": "dualmom",
-   "label": "Dual Momentum (Aktien vs. Anleihen)",
-   "value": 999.9627715776809,
-   "total": -3.722842231912438e-05,
-   "week": -0.002514185197636354,
-   "day": 0.0027238720317073195,
-   "fees": 3.0,
-   "trades": 3,
-   "dd": -0.07698889694840816,
-   "npos": 1,
-   "selected": false,
-   "worst_day": -0.03748867556090396,
-   "vol_d": 0.010111575291365341,
-   "ndays": 54
+   "ndays": 56
   },
   {
    "name": "cryptotrend",
@@ -106,88 +74,88 @@
    "npos": 0,
    "selected": false,
    "worst_day": -0.008177107983905252,
-   "vol_d": 0.0014528753517336695,
-   "ndays": 54
+   "vol_d": 0.0014262254631139187,
+   "ndays": 56
   },
   {
    "name": "bench_dca",
    "label": "Sparplan MSCI World (quartalsweise) (Vergleich)",
-   "value": 994.744966497395,
-   "total": -0.005255033502605033,
-   "week": -0.002658654778590064,
-   "day": -6.708154176815473e-05,
+   "value": 991.3968887110248,
+   "total": -0.008603111288975285,
+   "week": -0.006015471365581226,
+   "day": -0.00019243006844005262,
    "fees": 1.0,
    "trades": 1,
    "dd": -0.018548398527986953,
    "npos": 1,
    "selected": false,
    "worst_day": -0.00783771560245905,
-   "vol_d": 0.002668439011417895,
-   "ndays": 54
+   "vol_d": 0.0026422595775273485,
+   "ndays": 56
   },
   {
-   "name": "bench_world",
-   "label": "Buy & Hold EUNL.DE (Vergleich)",
-   "value": 980.4998302027467,
-   "total": -0.01950016979725333,
-   "week": -0.010718715547683777,
-   "day": -0.0002728167731240738,
+   "name": "klein",
+   "label": "Papier 200 \u20ac (MSCI World \u2013 Aktiv-Topf passt bei diesem Kapital nicht, ETF-Scheiben unter 20 \u20ac)",
+   "value": 197.99535469584853,
+   "total": -0.010023226520757378,
+   "week": -0.02425207069977786,
+   "day": -0.0007895224981628868,
    "fees": 1.0,
    "trades": 1,
-   "dd": -0.0737990084087281,
+   "dd": -0.07221702407751518,
    "npos": 1,
    "selected": false,
-   "worst_day": -0.032139789291539045,
-   "vol_d": 0.010949369808531118,
-   "ndays": 54
+   "worst_day": -0.03214002008121197,
+   "vol_d": 0.012209979272907227,
+   "ndays": 37
+  },
+  {
+   "name": "dualmom",
+   "label": "Dual Momentum (Aktien vs. Anleihen)",
+   "value": 976.3093815913456,
+   "total": -0.023690618408654385,
+   "week": -0.02610898457814992,
+   "day": 0.0026977801506833377,
+   "fees": 3.0,
+   "trades": 3,
+   "dd": -0.07698889694840816,
+   "npos": 1,
+   "selected": false,
+   "worst_day": -0.03748867556090396,
+   "vol_d": 0.01032928836948137,
+   "ndays": 56
+  },
+  {
+   "name": "riskparity",
+   "label": "Risiko-Parit\u00e4t (ohne Filter) (neu)",
+   "value": 970.576773425472,
+   "total": -0.029423226574528005,
+   "week": -0.0044324909626730635,
+   "day": 0.0023587632020727334,
+   "fees": 3.0831566342770644,
+   "trades": 5,
+   "dd": -0.04929387966130061,
+   "npos": 4,
+   "selected": false,
+   "worst_day": -0.014064378104962638,
+   "vol_d": 0.005912656985324359,
+   "ndays": 56
   },
   {
    "name": "coresat",
    "label": "Kern-Satellit 60 % MSCI World + Krypto-Trend (neu)",
-   "value": 977.4331998503619,
-   "total": -0.022566800149638078,
-   "week": -0.0064973922201021495,
-   "day": -0.0001646901645264709,
+   "value": 969.362344925155,
+   "total": -0.03063765507484506,
+   "week": -0.014700935353723854,
+   "day": -0.00047416431057667463,
    "fees": 1.309554888948352,
    "trades": 5,
    "dd": -0.05912057876523236,
    "npos": 1,
    "selected": false,
    "worst_day": -0.01930904088981844,
-   "vol_d": 0.007188750594909245,
-   "ndays": 54
-  },
-  {
-   "name": "bench_spy",
-   "label": "Buy & Hold SPY (Vergleich)",
-   "value": 973.650143637031,
-   "total": -0.02634985636296905,
-   "week": -0.009417331519294136,
-   "day": 0.002723819980211095,
-   "fees": 1.0,
-   "trades": 1,
-   "dd": -0.09424454906463742,
-   "npos": 1,
-   "selected": false,
-   "worst_day": -0.03748867556090396,
-   "vol_d": 0.0133681503132401,
-   "ndays": 54
-  },
-  {
-   "name": "riskparity",
-   "label": "Risiko-Parit\u00e4t (ohne Filter) (neu)",
-   "value": 973.0608301334771,
-   "total": -0.026939169866522894,
-   "week": -0.0018844739311424386,
-   "day": -0.0004844931900300775,
-   "fees": 3.0831566342770644,
-   "trades": 5,
-   "dd": -0.04735771681383405,
-   "npos": 4,
-   "selected": false,
-   "worst_day": -0.014064378104962638,
-   "vol_d": 0.0059871962138630715,
-   "ndays": 54
+   "vol_d": 0.007104774073714236,
+   "ndays": 56
   },
   {
    "name": "meta",
@@ -202,56 +170,72 @@
    "npos": 0,
    "selected": false,
    "worst_day": -0.013892089176055222,
-   "vol_d": 0.004884523940286437,
-   "ndays": 54
+   "vol_d": 0.004796026171000827,
+   "ndays": 56
+  },
+  {
+   "name": "bench_world",
+   "label": "Buy & Hold EUNL.DE (Vergleich)",
+   "value": 967.0867261539793,
+   "total": -0.03291327384602072,
+   "week": -0.02425194869379599,
+   "day": -0.0007896606461332834,
+   "fees": 1.0,
+   "trades": 1,
+   "dd": -0.0737990084087281,
+   "npos": 1,
+   "selected": false,
+   "worst_day": -0.032139789291539045,
+   "vol_d": 0.010841835214389708,
+   "ndays": 56
   },
   {
    "name": "guard",
    "label": "Schutzregeln 2-Signal + 5 %-Risiko (donchian) (Tom-Idee)",
-   "value": 965.3522629629409,
-   "total": -0.034647737037059034,
-   "week": 0.002402149033586154,
-   "day": 0.0004871713489387197,
+   "value": 960.2700170251933,
+   "total": -0.03972998297480668,
+   "week": -0.002875151746006055,
+   "day": 0.00047083611487774846,
    "fees": 11.568447709991315,
    "trades": 16,
    "dd": -0.060156429653477006,
    "npos": 1,
    "selected": false,
    "worst_day": -0.01402034156073595,
-   "vol_d": 0.005606856136607298,
-   "ndays": 54
+   "vol_d": 0.005519155143933465,
+   "ndays": 56
   },
   {
-   "name": "kelly",
-   "label": "Halbes-Kelly-Sizing (Tom-Idee)",
-   "value": 952.5272419935641,
-   "total": -0.04747275800643591,
-   "week": -0.0004251697249836317,
-   "day": 0.0014351306155397925,
-   "fees": 6.0,
-   "trades": 6,
-   "dd": -0.07343889735917597,
-   "npos": 4,
+   "name": "bench_spy",
+   "label": "Buy & Hold SPY (Vergleich)",
+   "value": 956.6701583169747,
+   "total": -0.04332984168302523,
+   "week": -0.02669261184357341,
+   "day": 0.002697797472597463,
+   "fees": 1.0,
+   "trades": 1,
+   "dd": -0.09424454906463742,
+   "npos": 1,
    "selected": false,
-   "worst_day": -0.029156675246393315,
-   "vol_d": 0.008086530331913654,
-   "ndays": 54
+   "worst_day": -0.03748867556090396,
+   "vol_d": 0.013335554006761794,
+   "ndays": 56
   },
   {
    "name": "donchian",
    "label": "Donchian-Breakout",
-   "value": 944.2606635259045,
-   "total": -0.05573933647409546,
-   "week": 0.002375806616427889,
-   "day": 0.00048194610152285655,
+   "value": 939.3437156715191,
+   "total": -0.060656284328480914,
+   "week": -0.0028437580249994765,
+   "day": 0.00046566476163389936,
    "fees": 9.742435115422989,
    "trades": 16,
    "dd": -0.081254995079309,
    "npos": 1,
    "selected": false,
    "worst_day": -0.028206276654355378,
-   "vol_d": 0.007251702930262517,
-   "ndays": 54
+   "vol_d": 0.0071266013781876225,
+   "ndays": 56
   },
   {
    "name": "ml",
@@ -266,8 +250,8 @@
    "npos": 0,
    "selected": false,
    "worst_day": -0.014240854971423134,
-   "vol_d": 0.004371157754416939,
-   "ndays": 54
+   "vol_d": 0.004296761059595503,
+   "ndays": 56
   },
   {
    "name": "edgegate",
@@ -282,56 +266,40 @@
    "npos": 0,
    "selected": false,
    "worst_day": -0.025134147372529725,
-   "vol_d": 0.005637310323263367,
-   "ndays": 54
+   "vol_d": 0.005538514264073265,
+   "ndays": 56
+  },
+  {
+   "name": "kelly",
+   "label": "Halbes-Kelly-Sizing (Tom-Idee)",
+   "value": 934.2376498003189,
+   "total": -0.06576235019968113,
+   "week": -0.0196181284209469,
+   "day": 0.000880475561179539,
+   "fees": 7.0,
+   "trades": 7,
+   "dd": -0.07750997088397482,
+   "npos": 3,
+   "selected": false,
+   "worst_day": -0.029156675246393315,
+   "vol_d": 0.00813402407926121,
+   "ndays": 56
   },
   {
    "name": "voltrend",
    "label": "Trend mit Volatilit\u00e4ts-Ziel",
-   "value": 929.7773009335209,
-   "total": -0.07022269906647904,
-   "week": -0.0006063355521738201,
-   "day": 0.0005467747489327213,
+   "value": 924.284450880248,
+   "total": -0.07571554911975209,
+   "week": -0.006510458547531073,
+   "day": 0.0005287432292928607,
    "fees": 12.728587224225492,
    "trades": 20,
    "dd": -0.09113504679297513,
    "npos": 1,
    "selected": false,
    "worst_day": -0.022779822714259934,
-   "vol_d": 0.008015514359125595,
-   "ndays": 54
-  },
-  {
-   "name": "trend",
-   "label": "Trend (MA-Crossover + Filter)",
-   "value": 927.1274295494536,
-   "total": -0.0728725704505464,
-   "week": -0.0027242972464306403,
-   "day": 0.001106712863266912,
-   "fees": 9.947720303473988,
-   "trades": 19,
-   "dd": -0.10364780344384439,
-   "npos": 3,
-   "selected": false,
-   "worst_day": -0.020255393833452207,
-   "vol_d": 0.0074611598924322516,
-   "ndays": 54
-  },
-  {
-   "name": "tsmom",
-   "label": "Zeitreihen-Momentum (w\u00f6chentlich)",
-   "value": 922.3071976025896,
-   "total": -0.0776928023974105,
-   "week": -0.002416767831118105,
-   "day": 0.0013313679640838405,
-   "fees": 6.824620056437251,
-   "trades": 15,
-   "dd": -0.1112819814179361,
-   "npos": 3,
-   "selected": false,
-   "worst_day": -0.022754024143351814,
-   "vol_d": 0.007775018066859852,
-   "ndays": 54
+   "vol_d": 0.007876600819298729,
+   "ndays": 56
   },
   {
    "name": "xsmom",
@@ -346,93 +314,125 @@
    "npos": 0,
    "selected": false,
    "worst_day": -0.034314880773248624,
-   "vol_d": 0.007816771577101325,
-   "ndays": 54
+   "vol_d": 0.0076786269941359914,
+   "ndays": 56
+  },
+  {
+   "name": "trend",
+   "label": "Trend (MA-Crossover + Filter)",
+   "value": 915.0165867314502,
+   "total": -0.08498341326854986,
+   "week": -0.015751470100254794,
+   "day": 0.0009555251595183556,
+   "fees": 9.947720303473988,
+   "trades": 19,
+   "dd": -0.10799060224241863,
+   "npos": 3,
+   "selected": false,
+   "worst_day": -0.020255393833452207,
+   "vol_d": 0.007430563668443216,
+   "ndays": 56
+  },
+  {
+   "name": "tsmom",
+   "label": "Zeitreihen-Momentum (w\u00f6chentlich)",
+   "value": 909.6187431639504,
+   "total": -0.09038125683604958,
+   "week": -0.016140817066586988,
+   "day": 0.001202654677670001,
+   "fees": 6.824620056437251,
+   "trades": 15,
+   "dd": -0.11348800517004531,
+   "npos": 3,
+   "selected": false,
+   "worst_day": -0.022754024143351814,
+   "vol_d": 0.007752272496045695,
+   "ndays": 56
   },
   {
    "name": "bench_btc",
    "label": "Buy & Hold BTC (Vergleich)",
-   "value": 615.5159483926661,
-   "total": -0.3844840516073339,
-   "week": 0.05848889259078027,
-   "day": -0.032732477404687876,
+   "value": 609.2713281453028,
+   "total": -0.3907286718546972,
+   "week": 0.04775016000790844,
+   "day": 0.018812426761033674,
    "fees": 0.999000999000999,
    "trades": 1,
    "dd": -0.4940122584412229,
    "npos": 1,
    "selected": false,
    "worst_day": -0.14832136475624602,
-   "vol_d": 0.03396288806516049,
-   "ndays": 54
+   "vol_d": 0.03396941393032876,
+   "ndays": 56
   }
  ],
- "total_fees": 87.22739702872276,
- "total_trades": 182,
+ "total_fees": 88.22739702872276,
+ "total_trades": 183,
  "last_cycles": {
-  "crypto": "2026-12-10T05:45:21",
-  "stocks": "2026-12-09T21:06:40",
+  "crypto": "2026-12-12T05:45:01",
+  "stocks": "2026-12-11T21:05:00",
   "all": null
  },
  "memecoins_trending": [
   {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "change_24h": 1.84502,
-   "risk": "keine Warnzeichen"
-  },
-  {
    "symbol": "PENGU",
    "name": "Pudgy Penguins",
-   "change_24h": 1.13919,
+   "change_24h": 1.50486,
    "risk": "keine Warnzeichen"
   },
   {
-   "symbol": "STRN",
-   "name": "Saturn",
+   "symbol": "AVAX",
+   "name": "Avalanche",
+   "change_24h": 5.25419,
+   "risk": "keine Warnzeichen"
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "change_24h": 1.92853,
+   "risk": "keine Warnzeichen"
+  },
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "change_24h": -7.39735,
+   "risk": "keine Warnzeichen"
+  },
+  {
+   "symbol": "BTW",
+   "name": "Bitway",
+   "change_24h": 8.23215,
+   "risk": "keine Warnzeichen"
+  },
+  {
+   "symbol": "NEAR",
+   "name": "NEAR Protocol",
+   "change_24h": -0.55178,
+   "risk": "keine Warnzeichen"
+  },
+  {
+   "symbol": "SOL",
+   "name": "Solana",
+   "change_24h": 0.59377,
+   "risk": "keine Warnzeichen"
+  },
+  {
+   "symbol": "PREDICT",
+   "name": "Predict.fun",
    "change_24h": null,
+   "risk": "keine Warnzeichen"
+  },
+  {
+   "symbol": "XRP",
+   "name": "XRP",
+   "change_24h": -0.04615,
+   "risk": "keine Warnzeichen"
+  },
+  {
+   "symbol": "EVAA",
+   "name": "EVAA Protocol",
+   "change_24h": 4.14942,
    "risk": "SEHR HOCH"
-  },
-  {
-   "symbol": "IOTX",
-   "name": "IoTeX",
-   "change_24h": 130.63236,
-   "risk": "SEHR HOCH"
-  },
-  {
-   "symbol": "ZETA",
-   "name": "ZetaChain",
-   "change_24h": -57.00654,
-   "risk": "SEHR HOCH"
-  },
-  {
-   "symbol": "ZEC",
-   "name": "Zcash",
-   "change_24h": 4.50967,
-   "risk": "keine Warnzeichen"
-  },
-  {
-   "symbol": "LIT",
-   "name": "Lighter",
-   "change_24h": 10.4413,
-   "risk": "keine Warnzeichen"
-  },
-  {
-   "symbol": "AERO",
-   "name": "Aero",
-   "change_24h": 7.16514,
-   "risk": "keine Warnzeichen"
-  },
-  {
-   "symbol": "PI",
-   "name": "Pi Network",
-   "change_24h": 2.61659,
-   "risk": "keine Warnzeichen"
-  },
-  {
-   "symbol": "QTC",
-   "name": "Quantus",
-   "change_24h": -8.37374,
-   "risk": "HOCH"
   }
  ],
  "selected_strategies": [
@@ -456,7 +456,7 @@
    {
     "id": "L051",
     "family": "satrend",
-    "ret": -0.011893195163671589,
+    "ret": -0.023895765316496183,
     "trades": 6
    }
   ],
@@ -464,22 +464,22 @@
   "decisions": [
    {
     "id": "L051",
-    "day": 47.5,
-    "decide_in": 13,
-    "status": "l\u00e4uft (Langsam-Pfad) \u2013 Entscheidung in 318 Tagen"
+    "day": 49.5,
+    "decide_in": 11,
+    "status": "l\u00e4uft (Langsam-Pfad) \u2013 Entscheidung in 316 Tagen"
    },
    {
     "id": "L176",
-    "day": 24.5,
-    "decide_in": 36,
-    "status": "l\u00e4uft \u2013 Entscheidung in 36 Tagen"
+    "day": 26.5,
+    "decide_in": 34,
+    "status": "l\u00e4uft \u2013 Entscheidung in 34 Tagen"
    }
   ],
   "meme_lab_trades": 0,
   "last_review": {
-   "time": "2026-12-10T04:07:01",
+   "time": "2026-12-12T04:16:27",
    "kind": "daily",
-   "errors": 2,
+   "errors": 0,
    "warnings": 4
   }
  },
@@ -504,96 +504,96 @@
    }
   },
   "tracked_wallets": 3,
-  "last_discovery": "2026-12-09T21:58:20",
+  "last_discovery": "2026-12-11T21:51:26",
   "desk": {
    "kills": {
-    "holder_min": 16,
-    "holder_zahl_fehlt": 3075,
-    "insider_cluster_gross": 1729,
-    "schaetzung_top10_risiko": 2625,
-    "schaetzung_insider_risiko": 5087,
-    "schaetzung_graph_risiko": 18505,
-    "liq_mcap": 16746,
-    "dev_anteil": 1181
+    "holder_min": 118,
+    "holder_zahl_fehlt": 3194,
+    "insider_cluster_gross": 4466,
+    "schaetzung_top10_risiko": 2999,
+    "schaetzung_insider_risiko": 5342,
+    "schaetzung_graph_risiko": 21463,
+    "liq_mcap": 16916,
+    "dev_anteil": 1538
    },
    "penalties": {
-    "liquiditaet_duenn": 8879,
-    "volumen_unter_marktwert": 2941,
+    "liquiditaet_duenn": 10132,
+    "volumen_unter_marktwert": 3003,
     "insider_cluster_mittel": 327,
-    "graph_insider_mittel": 651,
-    "pump_1h_moderat": 621,
+    "graph_insider_mittel": 681,
+    "pump_1h_moderat": 712,
     "top10_nahe_grenze": 1839,
-    "dev_serienstarter": 2770,
+    "dev_serienstarter": 2785,
     "insider_anteil_mittel": 162,
     "dev_anteil_ueber_1": 59,
-    "dev_ohne_migration": 210
+    "dev_ohne_migration": 244
    },
    "flex": {
-    "plausibel": 219
+    "plausibel": 249
    },
-   "pnl_usd": -6122.5311447208505,
+   "pnl_usd": -6818.757185573685,
    "open_positions": 0,
-   "trades": 673,
+   "trades": 759,
    "books": [
     {
      "name": "Hauptbuch",
-     "pnl_usd": -483.9828377145452,
+     "pnl_usd": -470.7564728530938,
      "open": 0,
-     "trades": 42
+     "trades": 46
     },
     {
      "name": "score65",
-     "pnl_usd": -541.7784610525882,
+     "pnl_usd": -600.8346559427172,
      "open": 0,
-     "trades": 74
+     "trades": 86
     },
     {
      "name": "score55",
-     "pnl_usd": -1059.1616833375388,
+     "pnl_usd": -1131.773780334994,
      "open": 0,
-     "trades": 90
+     "trades": 102
     },
     {
      "name": "stop35",
-     "pnl_usd": -766.8332878231433,
+     "pnl_usd": -796.8670094767949,
      "open": 0,
-     "trades": 100
+     "trades": 110
     },
     {
      "name": "rugsafe_lite",
-     "pnl_usd": -329.6585637468702,
+     "pnl_usd": -390.17815587649056,
      "open": 0,
-     "trades": 58
+     "trades": 66
     },
     {
      "name": "leiter50",
-     "pnl_usd": -776.4655821396227,
+     "pnl_usd": -844.6703643510671,
      "open": 0,
-     "trades": 73
+     "trades": 79
     },
     {
      "name": "leiter40_schnell",
-     "pnl_usd": -820.5653780027785,
+     "pnl_usd": -1011.8718321981951,
      "open": 0,
-     "trades": 93
+     "trades": 105
     },
     {
      "name": "schnellstop",
-     "pnl_usd": -917.3795100498146,
+     "pnl_usd": -975.2990795739595,
      "open": 0,
-     "trades": 78
+     "trades": 86
     },
     {
      "name": "winner_focus",
-     "pnl_usd": -319.82936682318405,
+     "pnl_usd": -459.8729113427951,
      "open": 0,
-     "trades": 34
+     "trades": 46
     },
     {
      "name": "sniper",
-     "pnl_usd": -106.87647403076517,
+     "pnl_usd": -136.63292362357788,
      "open": 0,
-     "trades": 31
+     "trades": 33
     }
    ]
   }
@@ -608,41 +608,41 @@
  "calibration": {
   "ml": {
    "n": 2521,
-   "brier": 0.2584,
+   "brier": 0.2573,
    "brier_base": 0.2415,
-   "skill": -0.0702,
+   "skill": -0.0654,
    "base_rate": 0.408,
-   "ece": 0.1006,
+   "ece": 0.0965,
    "bins": [
     {
-     "p": 0.295,
-     "hit": 0.387,
+     "p": 0.297,
+     "hit": 0.379,
      "n": 504
     },
     {
-     "p": 0.4,
-     "hit": 0.371,
+     "p": 0.399,
+     "hit": 0.385,
      "n": 504
     },
     {
-     "p": 0.461,
-     "hit": 0.436,
-     "n": 505
+     "p": 0.459,
+     "hit": 0.423,
+     "n": 504
     },
     {
-     "p": 0.522,
+     "p": 0.52,
      "hit": 0.427,
-     "n": 503
+     "n": 504
     },
     {
-     "p": 0.68,
-     "hit": 0.418,
+     "p": 0.682,
+     "hit": 0.426,
      "n": 505
     }
    ],
    "horizon": 10,
-   "from": "2025-12-09",
-   "to": "2026-11-29"
+   "from": "2025-12-11",
+   "to": "2026-12-01"
   },
   "edge": {
    "n": 78,
@@ -680,56 +680,56 @@
   "stale": [],
   "substituted": {
    "EUNL.DE": {
-    "2026-12-09": "Yahoo-Stundenkerzen"
+    "2026-12-11": "Yahoo-Stundenkerzen"
    },
    "BTC-USD": {
-    "2026-12-09": "Yahoo-Stundenkerzen"
+    "2026-12-11": "Yahoo-Stundenkerzen"
    },
    "ETH-USD": {
-    "2026-12-09": "Yahoo-Stundenkerzen"
+    "2026-12-11": "Yahoo-Stundenkerzen"
    },
    "SOL-USD": {
-    "2026-12-09": "Yahoo-Stundenkerzen"
+    "2026-12-11": "Yahoo-Stundenkerzen"
    },
    "DOGE-USD": {
-    "2026-12-09": "Yahoo-Stundenkerzen"
+    "2026-12-11": "Yahoo-Stundenkerzen"
    },
    "SHIB-USD": {
-    "2026-12-09": "Yahoo-Stundenkerzen"
+    "2026-12-11": "Yahoo-Stundenkerzen"
    },
    "PEPE24478-USD": {
-    "2026-12-09": "Yahoo-Stundenkerzen"
+    "2026-12-11": "Yahoo-Stundenkerzen"
    },
    "BONK-USD": {
-    "2026-12-09": "Yahoo-Stundenkerzen"
+    "2026-12-11": "Yahoo-Stundenkerzen"
    },
    "WIF-USD": {
-    "2026-12-09": "Yahoo-Stundenkerzen"
+    "2026-12-11": "Yahoo-Stundenkerzen"
    },
    "FLOKI-USD": {
-    "2026-12-09": "Yahoo-Stundenkerzen"
+    "2026-12-11": "Yahoo-Stundenkerzen"
    },
    "4GLD.DE": {
-    "2026-12-09": "Yahoo-Stundenkerzen"
+    "2026-12-11": "Yahoo-Stundenkerzen"
    },
    "EUNM.DE": {
-    "2026-12-09": "Yahoo-Stundenkerzen"
+    "2026-12-11": "Yahoo-Stundenkerzen"
    },
    "ZPRV.DE": {
-    "2026-12-09": "Yahoo-Stundenkerzen"
+    "2026-12-11": "Yahoo-Stundenkerzen"
    }
   }
  },
  "watcher": {
-  "line": "\u2139\ufe0f W\u00e4chter (24 h: 8 Info): \ud83d\udcf0 BBC Business: Federal Reserve hikes US interest rate and signals further rises likely in 2027 [federal reserve]",
-  "last_run": "2026-12-10T04:46:31+00:00",
+  "line": "\u2139\ufe0f W\u00e4chter (24 h: 1 Info): \ud83d\udcf0 Cointelegraph: Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading [bitcoin etf]",
+  "last_run": "2026-12-12T04:35:57+00:00",
   "active": [],
-  "alerts_total": 103
+  "alerts_total": 108
  },
  "kol_lab": {
-  "observed_swaps": 48741,
-  "median_lag_min": 782.7,
-  "median_premium": -0.6514971883639468,
+  "observed_swaps": 52294,
+  "median_lag_min": 746.5,
+  "median_premium": -0.6514900836103836,
   "books": {
    "kol_fast": {
     "value": 730.5220198095095,
@@ -751,67 +751,67 @@
    },
    {
     "name": "Cupsey",
-    "coverage": 1.0
+    "coverage": 0.7223
    },
    {
     "name": "dv",
-    "coverage": 0.3508
+    "coverage": 0.5007
    },
    {
     "name": "daumen",
-    "coverage": 0.6859
+    "coverage": 0.6693
+   },
+   {
+    "name": "ratwizard",
+    "coverage": 1.0
    },
    {
     "name": "noodle",
     "coverage": 1.0
    },
    {
-    "name": "ratwizard",
-    "coverage": 0.3436
+    "name": "zrool",
+    "coverage": 0.724
    },
    {
-    "name": "zrool",
+    "name": "kevszn",
+    "coverage": 0.994
+   },
+   {
+    "name": "noodle",
     "coverage": 1.0
    },
    {
     "name": "art",
-    "coverage": 0.3368
-   },
-   {
-    "name": "kevszn",
-    "coverage": 0.4194
-   },
-   {
-    "name": "MONKEYNUTS POTION",
-    "coverage": 0.9418
-   },
-   {
-    "name": "SCHARO",
-    "coverage": 0.9
+    "coverage": 0.5021
    },
    {
     "name": "washy lil bitch new",
-    "coverage": 0.8108
+    "coverage": 1.0
    },
    {
-    "name": "noodle",
+    "name": "MONKEYNUTS POTION",
+    "coverage": 1.0
+   },
+   {
+    "name": "SCHARO",
     "coverage": 1.0
    },
    {
     "name": "megga",
-    "coverage": 0.5
+    "coverage": 0.5023
    },
    {
     "name": "letterbomb",
-    "coverage": 0.9035
-   },
-   {
-    "name": "washy idiot dumbass",
-    "coverage": 0.9643
+    "coverage": 1.0
    },
    {
     "name": "publix",
-    "coverage": 0.9678
+    "coverage": 1.0
+   },
+   {
+    "name": "latuche",
+    "coverage": 0.9805
    }
   ],
   "watch": {
@@ -819,7 +819,7 @@
    "high": 270,
    "normal": 248,
    "copy": 270,
-   "polled_last": 8,
+   "polled_last": 26,
    "copy_only_high": true
   }
  },
@@ -836,33 +836,31 @@
   "open": 0,
   "qualified_wallets": 0,
   "observed_wallets": 2,
-  "last_cycle": "2026-12-10T05:45:40.233377",
+  "last_cycle": "2026-12-12T05:45:13.210863",
   "transport": {
    "connected": true,
    "queue_size": 0,
    "rpc": {
-    "requests": 10399,
+    "requests": 2764,
     "last_method": "getSignaturesForAddress",
     "last_status": 200,
-    "rate_limited": 1437,
-    "request_errors": 617,
-    "last_error": "HTTPSConnectionPool(host='api.mainnet-beta.solana.com', port=443): Read timed out. (read timeout=5)",
-    "rpc_errors": 2
+    "rate_limited": 74,
+    "request_errors": 26,
+    "last_error": "HTTPSConnectionPool(host='api.mainnet-beta.solana.com', port=443): Read timed out. (read timeout=5)"
    },
    "subscriptions": 4,
-   "connected_at": "2026-12-10T05:32:41.335094",
+   "connected_at": "2026-12-12T05:36:15.573580",
+   "notifications": 67,
+   "last_notification": "2026-12-12T04:25:08.622956",
+   "transaction_requests": 66,
+   "transaction_unavailable": 7,
    "last_error": "no close frame received or sent",
-   "reconnects": 901,
-   "notifications": 314,
-   "last_notification": "2026-12-10T04:25:27.284074",
-   "transaction_requests": 302,
-   "signed_swaps": 99,
-   "transaction_unavailable": 168,
-   "stale_notifications": 9
+   "reconnects": 133,
+   "signed_swaps": 54
   },
   "skipped": {
-   "stale_signal": 15,
-   "unqualified_wallet": 104
+   "stale_signal": 18,
+   "unqualified_wallet": 139
   },
   "latency_s": {
    "n": 0,
@@ -871,12 +869,12 @@
   }
  },
  "public_candles": {
-  "time": "2026-12-10 05:00:05.799515",
+  "time": "2026-12-12 05:00:05.153741",
   "coins": [
    {
     "coin": "LINK",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -884,7 +882,7 @@
    {
     "coin": "LINK",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -892,7 +890,7 @@
    {
     "coin": "LTC",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -900,7 +898,7 @@
    {
     "coin": "LTC",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -908,7 +906,7 @@
    {
     "coin": "ADA",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -916,7 +914,7 @@
    {
     "coin": "ADA",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -924,7 +922,7 @@
    {
     "coin": "AVAX",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -932,7 +930,7 @@
    {
     "coin": "AVAX",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -940,7 +938,7 @@
    {
     "coin": "XRP",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -948,7 +946,7 @@
    {
     "coin": "XRP",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -956,7 +954,7 @@
    {
     "coin": "DOT",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -964,7 +962,7 @@
    {
     "coin": "DOT",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -972,7 +970,7 @@
    {
     "coin": "BNB",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -980,7 +978,7 @@
    {
     "coin": "BNB",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 6,
     "stale": false,
     "recent_missing": 0
@@ -988,7 +986,7 @@
    {
     "coin": "DOGE",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -996,7 +994,7 @@
    {
     "coin": "DOGE",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -1004,7 +1002,7 @@
    {
     "coin": "SHIB",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -1012,7 +1010,7 @@
    {
     "coin": "SHIB",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -1020,7 +1018,7 @@
    {
     "coin": "PEPE",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -1028,7 +1026,7 @@
    {
     "coin": "PEPE",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -1036,7 +1034,7 @@
    {
     "coin": "BONK",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -1044,7 +1042,7 @@
    {
     "coin": "BONK",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -1052,7 +1050,7 @@
    {
     "coin": "FLOKI",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -1060,7 +1058,7 @@
    {
     "coin": "FLOKI",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -1068,7 +1066,7 @@
    {
     "coin": "WIF",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -1076,7 +1074,7 @@
    {
     "coin": "WIF",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -1084,7 +1082,7 @@
    {
     "coin": "ARB",
     "interval": "1d",
-    "last": "2026-12-09 00:00:00",
+    "last": "2026-12-11 00:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -1092,7 +1090,7 @@
    {
     "coin": "ARB",
     "interval": "1h",
-    "last": "2026-12-10 04:00:00",
+    "last": "2026-12-12 04:00:00",
     "missing": 0,
     "stale": false,
     "recent_missing": 0
@@ -1102,31 +1100,31 @@
  "bot_running": true,
  "health": {
   "level": "HINWEIS",
-  "time": "2026-12-10T05:45:27+00:00"
+  "time": "2026-12-12T04:41:32+00:00"
  },
  "path_to_real_money": {
   "title": "Weg zu echtem Geld",
   "play_money": true,
-  "live_trades_24h": 0,
+  "live_trades_24h": 1,
   "lab": {
-   "pnl_eur": 2049.46,
+   "pnl_eur": 1893.28,
    "costs_eur": 197.3
   },
   "desk": {
-   "pnl_usd": -6122.5311447208505,
-   "trades": 673,
+   "pnl_usd": -6818.757185573685,
+   "trades": 759,
    "open_positions": 0,
-   "pnl_usd_24h": -811.0752408618308
+   "pnl_usd_24h": -1146.42446199268
   },
   "session": {
-   "date": "2026-12-10",
-   "start": 1796589072.7995858,
-   "start_equity": 2189.28,
+   "date": "2026-12-12",
+   "start": 1796968295.3419936,
+   "start_equity": 2073.41,
    "origin": "bot",
-   "pnl": -86.11,
-   "balance": -86.11,
-   "pct": -3.93,
-   "mult": 0.96
+   "pnl": -0.0,
+   "balance": -0.0,
+   "pct": -0.0,
+   "mult": 1.0
   },
   "sniper_24h": {
    "pnl_usd": 0.0,
@@ -1138,8 +1136,8 @@
     "family": "cryptorebound",
     "symbol": "SOL-USD",
     "ret": 0.0069760322889382,
-    "decide_in": 36,
-    "status": "l\u00e4uft \u2013 Entscheidung in 36 Tagen",
+    "decide_in": 34,
+    "status": "l\u00e4uft \u2013 Entscheidung in 34 Tagen",
     "promoted": false
    }
   ],
@@ -1147,26 +1145,50 @@
   "pass_check": {
    "earliest": "15./16.12.2026",
    "light": "red",
-   "reason": "Noch rot, weil \u00fcber L176 erst in 36 Tagen entschieden wird."
+   "reason": "Noch rot, weil \u00fcber L176 erst in 34 Tagen entschieden wird."
   }
  },
  "sniper": {
-  "updated_berlin": "10.12.2026, 06:45",
+  "updated_berlin": "12.12.2026, 06:44",
   "counts": {
    "gruen": 0,
-   "gelb": 0,
-   "rot": 12
+   "gelb": 1,
+   "rot": 6
   },
   "candidates": [
    {
-    "symbol": "Poppy",
+    "symbol": "LDR",
+    "verdict": "gelb",
+    "score": 37.01,
+    "why": "Sicherheits-Check bestanden, aber: Score nur 37 (unter 50).",
+    "liq": 28566.13,
+    "h1_pct": 5.55,
+    "top10_pct": 21.08340229901332,
+    "url": "https://dexscreener.com/solana/bwmg7qfcbclvmnj2b2uneubykkmby4gxazsn4qrwl7lj",
+    "smart_n": 0,
+    "smart_bonus": 0,
+    "smart_wallets": [],
+    "x_accounts": 0,
+    "x_bonus": 0,
+    "x_posts": 0,
+    "x_users": [],
+    "x_early": 0,
+    "x_early_rate": null,
+    "x_late": 0,
+    "x_velocity": "flat",
+    "dead": [],
+    "verdict_no_dead": "gelb",
+    "strat": []
+   },
+   {
+    "symbol": "MOONCAT",
     "verdict": "rot",
-    "score": 67.02,
-    "why": "Nicht kaufen: tot/abw\u00e4rts: Kurs 66 % unter dem beobachteten Hoch; tot/abw\u00e4rts: in 6 h schon -38 %; gro\u00dfes Insider-Netzwerk.",
-    "liq": 32286.66,
-    "h1_pct": 21.43,
-    "top10_pct": 23.582407485995798,
-    "url": "https://dexscreener.com/solana/gr2fb1rpzx6xqwfex1tf3hnauckdhxvg21vqf2ynz5jl",
+    "score": 71.49,
+    "why": "Nicht kaufen: tot/abw\u00e4rts: Kurs 81 % unter dem beobachteten Hoch; tot/abw\u00e4rts: in 24 h schon -70 %; gro\u00dfes Insider-Netzwerk.",
+    "liq": 43306.8,
+    "h1_pct": 14.11,
+    "top10_pct": 22.487165630015713,
+    "url": "https://dexscreener.com/solana/1ez9jtltgvyysqkysmt2ai5ewrd4ua7ea7ady2nn3ph",
     "smart_n": 0,
     "smart_bonus": 0,
     "smart_wallets": [],
@@ -1179,21 +1201,21 @@
     "x_late": 0,
     "x_velocity": "flat",
     "dead": [
-     "tot/abw\u00e4rts: Kurs 66 % unter dem beobachteten Hoch",
-     "tot/abw\u00e4rts: in 6 h schon -38 %"
+     "tot/abw\u00e4rts: Kurs 81 % unter dem beobachteten Hoch",
+     "tot/abw\u00e4rts: in 24 h schon -70 %"
     ],
     "verdict_no_dead": "rot",
     "strat": []
    },
    {
-    "symbol": "UEI",
+    "symbol": "QEPE",
     "verdict": "rot",
-    "score": 62.44,
-    "why": "Nicht kaufen: tot/abw\u00e4rts: Kurs 49 % unter dem beobachteten Hoch.",
-    "liq": 53845.23,
-    "h1_pct": 14.85,
-    "top10_pct": 15.131716456895502,
-    "url": "https://dexscreener.com/solana/chnkwcm9vqzwnjgayv4eqm95rn3pffea26cchq8i9o2t",
+    "score": 68.52,
+    "why": "Nicht kaufen: tot/abw\u00e4rts: Kurs 80 % unter dem beobachteten Hoch; gro\u00dfes Insider-Netzwerk; gro\u00dfer Insider-Cluster.",
+    "liq": 51963.47,
+    "h1_pct": 14.92,
+    "top10_pct": 19.626420593567282,
+    "url": "https://dexscreener.com/solana/ctadhpqlb6xfdkmjhkhrnv28up6pe3f66abudv7ckhg",
     "smart_n": 0,
     "smart_bonus": 0,
     "smart_wallets": [],
@@ -1206,268 +1228,238 @@
     "x_late": 0,
     "x_velocity": "flat",
     "dead": [
-     "tot/abw\u00e4rts: Kurs 49 % unter dem beobachteten Hoch"
+     "tot/abw\u00e4rts: Kurs 80 % unter dem beobachteten Hoch"
     ],
-    "verdict_no_dead": "gruen",
-    "strat": []
-   },
-   {
-    "symbol": "HOLD",
-    "verdict": "rot",
-    "score": 62.16,
-    "why": "Nicht kaufen: Liquidit\u00e4t nicht zu 100 % gesperrt oder verbrannt.",
-    "liq": 136201.62,
-    "h1_pct": 56.16,
-    "top10_pct": 16.329703395672233,
-    "url": "https://dexscreener.com/solana/hphvgyfgpr7oh5v3w8dejp2giyraywa4xe77t51lnd9e",
-    "smart_n": 0,
-    "smart_bonus": 0,
-    "smart_wallets": [],
-    "x_accounts": 1,
-    "x_bonus": 0,
-    "x_posts": 1,
-    "x_users": [
-     "AlphaPips0"
-    ],
-    "x_early": 0,
-    "x_early_rate": null,
-    "x_late": 0,
-    "x_velocity": "flat",
-    "dead": [],
     "verdict_no_dead": "rot",
     "strat": []
-   },
-   {
-    "symbol": "Cupsey",
-    "verdict": "rot",
-    "score": 54.83,
-    "why": "Nicht kaufen: schon verloren, Sperre bis 03:15 Uhr (11.12.) (Verlust in Buch steady_buyers); schon verloren, Sperre bis 03:15 Uhr (11.12.) (Verlust in Buch steady buyers).",
-    "liq": 83990.23,
-    "h1_pct": 12.36,
-    "top10_pct": 19.348040920380033,
-    "url": "https://dexscreener.com/solana/dfsgsp9sncwn4njugxvz7vtkqjc54chspp3qb5fsyddf",
-    "smart_n": 0,
-    "smart_bonus": 0,
-    "smart_wallets": [],
-    "x_accounts": 4,
-    "x_bonus": 0,
-    "x_posts": 4,
-    "x_users": [
-     "EarlyChad_",
-     "Solwhale1000X"
-    ],
-    "x_early": 0,
-    "x_early_rate": null,
-    "x_late": 0,
-    "x_velocity": "flat",
-    "dead": [],
-    "verdict_no_dead": "gruen",
-    "strat": [
-     "dip_buy"
-    ]
    },
    {
     "symbol": "TWO",
     "verdict": "rot",
-    "score": 53.15,
-    "why": "Nicht kaufen: Liquidit\u00e4t nicht zu 100 % gesperrt oder verbrannt; gro\u00dfes Insider-Netzwerk; gro\u00dfer Insider-Cluster.",
-    "liq": 73943.68,
-    "h1_pct": 8.33,
-    "top10_pct": 19.486527816329254,
+    "score": 55.04,
+    "why": "Nicht kaufen: tot/abw\u00e4rts: Kurs 45 % unter dem beobachteten Hoch; gro\u00dfes Insider-Netzwerk; gro\u00dfer Insider-Cluster.",
+    "liq": 96434.56,
+    "h1_pct": 16.81,
+    "top10_pct": 13.746632681014628,
     "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
     "smart_n": 0,
     "smart_bonus": 0,
     "smart_wallets": [],
-    "x_accounts": 1,
+    "x_accounts": 0,
     "x_bonus": 0,
-    "x_posts": 1,
-    "x_users": [
-     "Jota65361040"
-    ],
+    "x_posts": 0,
+    "x_users": [],
     "x_early": 0,
     "x_early_rate": null,
     "x_late": 0,
     "x_velocity": "flat",
-    "dead": [],
+    "dead": [
+     "tot/abw\u00e4rts: Kurs 45 % unter dem beobachteten Hoch"
+    ],
     "verdict_no_dead": "rot",
     "strat": []
    },
    {
-    "symbol": "CLAWDE",
+    "symbol": "TA",
     "verdict": "rot",
-    "score": 50.56,
-    "why": "Nicht kaufen: schon verloren, Sperre bis 04:10 Uhr (11.12.) (Verlust in Buch fresh_launch); schon verloren, Sperre bis 04:10 Uhr (11.12.) (Verlust in Buch fresh launch).",
-    "liq": 60755.38,
-    "h1_pct": 11.24,
-    "top10_pct": 5.407921502937897,
-    "url": "https://dexscreener.com/solana/fxcydxgeshsaw9fddhnbov7ahfdcasxpyrebngynykgt",
+    "score": 52.24,
+    "why": "Nicht kaufen: tot/abw\u00e4rts: Kurs 60 % unter dem beobachteten Hoch; tot/abw\u00e4rts: in 6 h schon -58 %; Liquidit\u00e4t nicht zu 100 % gesperrt oder verbrannt.",
+    "liq": 41486.49,
+    "h1_pct": -6.85,
+    "top10_pct": 21.722604265676758,
+    "url": "https://dexscreener.com/solana/45yztfonhrkgvg2udmcggalhycarvxutu3c3y4bwbkwx",
     "smart_n": 0,
     "smart_bonus": 0,
     "smart_wallets": [],
-    "x_accounts": 1,
+    "x_accounts": 0,
     "x_bonus": 0,
-    "x_posts": 2,
-    "x_users": [
-     "memelordx_"
-    ],
-    "x_early": 1,
-    "x_early_rate": 33,
+    "x_posts": 0,
+    "x_users": [],
+    "x_early": 0,
+    "x_early_rate": null,
     "x_late": 0,
     "x_velocity": "flat",
-    "dead": [],
-    "verdict_no_dead": "gruen",
-    "strat": [
-     "x_early"
-    ]
+    "dead": [
+     "tot/abw\u00e4rts: Kurs 60 % unter dem beobachteten Hoch",
+     "tot/abw\u00e4rts: in 6 h schon -58 %"
+    ],
+    "verdict_no_dead": "rot",
+    "strat": []
+   },
+   {
+    "symbol": "Punch",
+    "verdict": "rot",
+    "score": 50.44,
+    "why": "Nicht kaufen: schon verloren, Sperre bis 13:45 (Verlust in Buch steady_buyers); tot/abw\u00e4rts: Kurs 61 % unter dem beobachteten Hoch; schon verloren, Sperre bis 13:45 (Verlust in Buch steady buyers).",
+    "liq": 27094.73,
+    "h1_pct": -0.75,
+    "top10_pct": 26.434206613852137,
+    "url": "https://dexscreener.com/solana/fnmrwjwa9n4j4gjdxhvt2dhus6xc4acpfubrwbmshmvt",
+    "smart_n": 0,
+    "smart_bonus": 0,
+    "smart_wallets": [],
+    "x_accounts": 0,
+    "x_bonus": 0,
+    "x_posts": 0,
+    "x_users": [],
+    "x_early": 0,
+    "x_early_rate": null,
+    "x_late": 0,
+    "x_velocity": "flat",
+    "dead": [
+     "tot/abw\u00e4rts: Kurs 61 % unter dem beobachteten Hoch"
+    ],
+    "verdict_no_dead": "gelb",
+    "strat": []
    }
   ],
   "telegram": "aktiv",
   "book": {
-   "pnl_usd": -106.87647403076517,
+   "pnl_usd": -136.63292362357788,
    "open": 0,
-   "trades": 31,
+   "trades": 33,
    "start_cash": 2210.0424766540527
   },
   "race": [
    {
     "name": "sniper",
     "label": "Sniper",
-    "pnl_usd": -106.88,
-    "realized_usd": -106.88,
+    "pnl_usd": -136.63,
+    "realized_usd": -136.63,
     "today_usd": 0,
     "today_trades": 0,
-    "trades": 15,
+    "trades": 16,
     "wins": 6,
-    "hit_pct": 40,
+    "hit_pct": 38,
     "open": 0,
     "started": 1796221230.9839692
    },
    {
     "name": "steady_buyers",
     "label": "Stetig",
-    "pnl_usd": -311.75,
-    "realized_usd": -311.75,
-    "today_usd": -2.1,
-    "today_trades": 2,
-    "trades": 26,
+    "pnl_usd": -456.75,
+    "realized_usd": -456.75,
+    "today_usd": -25.66,
+    "today_trades": 1,
+    "trades": 32,
     "wins": 7,
-    "hit_pct": 27,
+    "hit_pct": 22,
     "open": 0,
     "started": 1796293774.967022
    },
    {
     "name": "fresh_launch",
     "label": "Frisch",
-    "pnl_usd": -339.48,
-    "realized_usd": -339.48,
-    "today_usd": -46.67,
+    "pnl_usd": -517.75,
+    "realized_usd": -517.75,
+    "today_usd": -178.27,
     "today_trades": 2,
-    "trades": 13,
+    "trades": 15,
     "wins": 1,
-    "hit_pct": 8,
+    "hit_pct": 7,
     "open": 0,
     "started": 1796293774.967022
    },
    {
     "name": "dip_buy",
     "label": "Dip",
-    "pnl_usd": -430.32,
-    "realized_usd": -430.32,
-    "today_usd": 127.86,
-    "today_trades": 3,
-    "trades": 28,
-    "wins": 6,
-    "hit_pct": 21,
+    "pnl_usd": -646.76,
+    "realized_usd": -646.76,
+    "today_usd": -135.85,
+    "today_trades": 1,
+    "trades": 36,
+    "wins": 8,
+    "hit_pct": 22,
     "open": 0,
     "started": 1796293774.967022
    },
    {
     "name": "x_early",
     "label": "X-Frueh",
-    "pnl_usd": -454.7,
-    "realized_usd": -454.7,
-    "today_usd": 88.02,
-    "today_trades": 2,
-    "trades": 20,
-    "wins": 4,
-    "hit_pct": 20,
+    "pnl_usd": -668.19,
+    "realized_usd": -668.19,
+    "today_usd": -133.96,
+    "today_trades": 1,
+    "trades": 27,
+    "wins": 5,
+    "hit_pct": 19,
     "open": 0,
     "started": 1796293774.967022
    }
   ],
   "versionen": {
-   "line": "Versionen-Vergleich (virtuell, Gewinne/Verluste): Aktuell -393 $ (7/18) \u00b7 Locker -500 $ (7/23) \u00b7 Moonbag -370 $ (5/17) \u00b7 Alt R14 -389 $ (5/16) \u00b7 X-Boost -393 $ (7/18) \u00b7 Turbo -816 $ (14/52) \u00b7 Turbo-Strikt -890 $ (12/53) \u00b7 Scalp -794 $ (20/49) \u00b7 Pyramide -927 $ (3/35) \u00b7 Smart-Copy +0 $ (0/0) \u00b7 KOL-Fast -669 $ (5/28) \u00b7 Breakout -605 $ (7/36) \u00b7 Early -561 $ (7/28) \u00b7 Early-DCA -795 $ (2/41) \u2014 vorn: Smart-Money-Copy",
+   "line": "Versionen-Vergleich (virtuell, Gewinne/Verluste): Aktuell -697 $ (8/29) \u00b7 Locker -648 $ (12/38) \u00b7 Moonbag -679 $ (6/28) \u00b7 Alt R14 -680 $ (7/30) \u00b7 X-Boost -697 $ (8/29) \u00b7 Turbo -1005 $ (20/71) \u00b7 Turbo-Strikt -1046 $ (17/74) \u00b7 Scalp -986 $ (26/67) \u00b7 Pyramide -1010 $ (6/49) \u00b7 Smart-Copy +0 $ (0/0) \u00b7 KOL-Fast -810 $ (6/33) \u00b7 Breakout -908 $ (9/51) \u00b7 Early -775 $ (10/39) \u00b7 Early-DCA -940 $ (7/56) \u2014 vorn: Smart-Money-Copy",
    "rows": [
     {
      "short": "Aktuell",
-     "pnl": -393.02,
-     "wins": 7,
-     "losses": 18,
-     "dd": 558.96,
-     "open": 0
+     "pnl": -697.17,
+     "wins": 8,
+     "losses": 29,
+     "dd": 709.42,
+     "open": 1
     },
     {
      "short": "Locker",
-     "pnl": -500.2,
-     "wins": 7,
-     "losses": 23,
-     "dd": 629.61,
+     "pnl": -648.18,
+     "wins": 12,
+     "losses": 38,
+     "dd": 667.15,
      "open": 0
     },
     {
      "short": "Moonbag",
-     "pnl": -369.87,
-     "wins": 5,
-     "losses": 17,
-     "dd": 506.03,
-     "open": 0
-    },
-    {
-     "short": "Alt R14",
-     "pnl": -389.49,
-     "wins": 5,
-     "losses": 16,
-     "dd": 556.21,
-     "open": 0
-    },
-    {
-     "short": "X-Boost",
-     "pnl": -393.02,
-     "wins": 7,
-     "losses": 18,
-     "dd": 558.96,
-     "open": 0
-    },
-    {
-     "short": "Turbo",
-     "pnl": -815.55,
-     "wins": 14,
-     "losses": 52,
-     "dd": 891.29,
-     "open": 2
-    },
-    {
-     "short": "Turbo-Strikt",
-     "pnl": -890.09,
-     "wins": 12,
-     "losses": 53,
-     "dd": 957.72,
+     "pnl": -678.7,
+     "wins": 6,
+     "losses": 28,
+     "dd": 691.06,
      "open": 1
     },
     {
-     "short": "Scalp",
-     "pnl": -794.19,
+     "short": "Alt R14",
+     "pnl": -679.65,
+     "wins": 7,
+     "losses": 30,
+     "dd": 688.64,
+     "open": 1
+    },
+    {
+     "short": "X-Boost",
+     "pnl": -697.17,
+     "wins": 8,
+     "losses": 29,
+     "dd": 709.42,
+     "open": 1
+    },
+    {
+     "short": "Turbo",
+     "pnl": -1004.53,
      "wins": 20,
-     "losses": 49,
-     "dd": 854.22,
+     "losses": 71,
+     "dd": 1072.6,
+     "open": 1
+    },
+    {
+     "short": "Turbo-Strikt",
+     "pnl": -1045.84,
+     "wins": 17,
+     "losses": 74,
+     "dd": 1108.27,
+     "open": 0
+    },
+    {
+     "short": "Scalp",
+     "pnl": -985.72,
+     "wins": 26,
+     "losses": 67,
+     "dd": 1045.75,
      "open": 0
     },
     {
      "short": "Pyramide",
-     "pnl": -927.04,
-     "wins": 3,
-     "losses": 35,
-     "dd": 1015.36,
+     "pnl": -1010.15,
+     "wins": 6,
+     "losses": 49,
+     "dd": 1082.22,
      "open": 1
     },
     {
@@ -1480,45 +1472,61 @@
     },
     {
      "short": "KOL-Fast",
-     "pnl": -668.55,
-     "wins": 5,
-     "losses": 28,
-     "dd": 668.55,
+     "pnl": -809.9,
+     "wins": 6,
+     "losses": 33,
+     "dd": 809.9,
      "open": 0
     },
     {
      "short": "Breakout",
-     "pnl": -604.56,
-     "wins": 7,
-     "losses": 36,
-     "dd": 611.03,
-     "open": 1
+     "pnl": -907.63,
+     "wins": 9,
+     "losses": 51,
+     "dd": 907.63,
+     "open": 0
     },
     {
      "short": "Early",
-     "pnl": -561.4,
-     "wins": 7,
-     "losses": 28,
-     "dd": 680.16,
-     "open": 1
+     "pnl": -775.04,
+     "wins": 10,
+     "losses": 39,
+     "dd": 862.87,
+     "open": 0
     },
     {
      "short": "Early-DCA",
-     "pnl": -795.35,
-     "wins": 2,
-     "losses": 41,
-     "dd": 906.65,
-     "open": 2
+     "pnl": -939.59,
+     "wins": 7,
+     "losses": 56,
+     "dd": 956.68,
+     "open": 0
     }
    ]
   },
   "winners": {
-   "n": 15,
+   "n": 16,
    "wins": 6,
-   "losses": 9,
-   "realized": -106.86,
+   "losses": 10,
+   "realized": -136.62,
    "open": 0,
    "trades": [
+    {
+     "symbol": "SC",
+     "mint": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU",
+     "time": 1796898115.7032034,
+     "pnl": -29.76,
+     "pct": -17.7,
+     "hold_min": 9,
+     "reason": "Stop-Loss",
+     "score": 83.03,
+     "liq": 28146.34,
+     "h1_order": 51.06,
+     "x_accounts": 1,
+     "smart_n": 0,
+     "peak_pct": 10.0,
+     "giveback_pct": 27.7
+    },
     {
      "symbol": "LAURA",
      "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
@@ -1761,25 +1769,25 @@
     }
    ],
    "win_h1_med": 9.6,
-   "lose_h1_med": 15.1,
+   "lose_h1_med": 21.1,
    "win_hold_med": 93.5,
-   "lose_hold_med": 32,
-   "peak_med": 20.6,
+   "lose_hold_med": 20.5,
+   "peak_med": 20.5,
    "giveback_med": 28.9,
    "pattern_ok": true
   },
   "rejects": {
    "fresh_launch": [
-    10618,
-    37,
+    13410,
+    44,
     [
      [
       "hartes Rot oder tot/Sperre",
-      75
+      76
      ],
      [
       "Alter nicht im Fenster",
-      9
+      8
      ],
      [
       "Score unter 50",
@@ -1788,12 +1796,12 @@
     ]
    ],
    "steady_buyers": [
-    10618,
-    135,
+    13410,
+    148,
     [
      [
       "hartes Rot oder tot/Sperre",
-      75
+      76
      ],
      [
       "Score unter 50",
@@ -1801,21 +1809,21 @@
      ],
      [
       "1-h-Kurs au\u00dferhalb des Fensters",
-      6
+      5
      ]
     ]
    ],
    "dip_buy": [
-    10618,
-    187,
+    13410,
+    207,
     [
      [
       "hartes Rot oder tot/Sperre",
-      75
+      76
      ],
      [
       "kein R\u00fccksetzer im Fenster",
-      10
+      9
      ],
      [
       "Score unter 50",
@@ -1824,16 +1832,16 @@
     ]
    ],
    "x_early": [
-    10618,
-    219,
+    13410,
+    268,
     [
      [
       "hartes Rot oder tot/Sperre",
-      75
+      76
      ],
      [
       "kein X-Fr\u00fchsignal",
-      10
+      9
      ],
      [
       "Score unter 50",
@@ -1843,20 +1851,11 @@
    ]
   },
   "rejects_since": 1796300791.5895565,
-  "rejects_scans": 1048,
-  "strat_hits": [
-   [
-    "dip_buy",
-    "Cupsey"
-   ],
-   [
-    "x_early",
-    "CLAWDE"
-   ]
-  ],
+  "rejects_scans": 1332,
+  "strat_hits": [],
   "dead": {
-   "killed": 4,
-   "flipped": 2
+   "killed": 5,
+   "flipped": 1
   },
   "smart": {
    "coins_with_buys": 1,
@@ -1865,9 +1864,9 @@
   },
   "x": {
    "coins": 37,
-   "investigated_hits": 7,
-   "flipped": 3,
-   "feed_age_min": 17
+   "investigated_hits": 1,
+   "flipped": 0,
+   "feed_age_min": 13
   },
   "gmgn": {
    "on": false,
@@ -1877,47 +1876,47 @@
    "last": null
   },
   "x_feed": {
-   "age_min": 17,
+   "age_min": 0,
    "stale": false
   },
   "x_skill": {
-   "scored": 860,
-   "repeat": 388,
+   "scored": 946,
+   "repeat": 419,
    "early": 3,
    "top": [
     {
-     "user": "CMSLDSF",
-     "rate": 100,
-     "n": 3
+     "user": "Abo_faisal1957",
+     "rate": 67,
+     "n": 6
     },
     {
-     "user": "FMKP88",
-     "rate": 100,
-     "n": 3
+     "user": "Detroitsolana",
+     "rate": 75,
+     "n": 4
     },
     {
-     "user": "BMXH0",
-     "rate": 100,
-     "n": 3
+     "user": "MemeInsight247",
+     "rate": 42,
+     "n": 19
     }
    ]
   },
   "counts_strict": {
    "gruen": 0,
    "gelb": 0,
-   "rot": 12
+   "rot": 7
   },
   "rules": "locker",
   "pulse": {
-   "alive_s": 11,
-   "scan_age_s": 1007,
-   "last_scan_berlin": "10.12.2026, 06:28",
-   "scans_ok": 535,
-   "scans_failed": 1,
+   "alive_s": 9,
+   "scan_age_s": 9,
+   "last_scan_berlin": "12.12.2026, 06:45",
+   "scans_ok": 156,
+   "scans_failed": 0,
    "pauses_24h": 41,
-   "paused_min_24h": 307,
-   "last_pause_berlin": "10.12.2026, 06:45",
-   "last_pause_min": 12
+   "paused_min_24h": 377,
+   "last_pause_berlin": "12.12.2026, 06:44",
+   "last_pause_min": 7
   }
  }
 }
